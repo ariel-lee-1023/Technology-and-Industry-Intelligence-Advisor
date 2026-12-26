@@ -1,0 +1,316 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-01-disagreement",
+        "kind": "disagreement",
+        "partition": "development",
+        "group": "dev-01-disagreement",
+        "prompt": "A rival calls a defense software pilot and a financing boom proof that a vendor like Palantir will dominate. What would justify competing?",
+        "criteria": {
+          "method": "Contrast the founders’ public mission with independent evidence on how contracts and deployments were won.",
+          "condition": "Separate capital phase from repeated demand and identify a reason to walk away."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      },
+      {
+        "id": "dev-01-inapplicable",
+        "kind": "inapplicable",
+        "partition": "development",
+        "group": "dev-01-inapplicable",
+        "prompt": "Can a single opening-day stock price date the deployment of a technological revolution?",
+        "criteria": {
+          "method": "Distinguish the level and time scale.",
+          "condition": "Specify missing diffusion evidence."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Fund a limited bid for one mission workflow. Defer a full platform build.** A pilot shows that one buyer will try the rival’s software. A financing boom may let the rival subsidize deployments for years. Neither tells us who controls the next purchase or what it costs to serve the next unit.\n\nFirst, find a mission owner who can name an unmet need and a contracting officer who can identify a funded route to production. Confirm that we can access the necessary data, obtain approval to deploy, and compete for that work separately. If the incumbent controls the interfaces, even a better product may need its permission to reach users.\n\nOffer a paid comparison against the current workflow on representative tasks. Agree in advance on a useful reduction in decision time, with no increase in consequential errors. Count integration, training, security review and ongoing field support. Test whether a second unit can adopt the same software with little additional engineering.\n\n**Expand if** the first buyer commits production funds, the second confirms repeatability, and expected margins cover those costs through a realistic procurement delay. Otherwise cap spending. If the rival converts trials into exclusive multi-unit contracts or bundles our feature at negligible cost, pursue a supplier role only if the terms leave a viable margin. Walk away if they don’t.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The proposed buyer and procurement checks omit the founders’ public mission and any comparison with an independent account of past wins. The answer separates financing for subsidized trials from funded repeat use and exits if bundling leaves no viable margin."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No.** Use the opening price to date a market event. Report the onset of deployment as a range of years supported by evidence of widespread use.\n\nDeployment begins when firms across the economy start reorganizing production around a technology whose infrastructure has been built during installation. Investors can bid up a pioneering firm's shares in anticipation of that transition while most businesses still use the old methods. Conversely, a firm can go public years after its customers have adopted the technology. Even the size of an opening-day premium requires a comparison with the offer price.\n\nTo estimate the transition, track when firms outside the pioneering sector invest in complementary equipment, change working practices and sustain adoption. Look for productivity gains across those industries, allowing for a lag as firms learn. Check whether financing has shifted from speculation in the technology itself toward investment in its productive uses. A market crash or a change in regulation may help explain that shift, but neither dates it on its own.\n\nIndustries and countries may cross the threshold at different times. If independent records show a broad, sustained shift concentrated around the opening, I would use that date as a convenient historical marker and state the geographic scope. The records would justify the choice.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer separates a single firm's opening day from years of economy-wide reorganization. Complementary investment, sustained adoption and productivity across other industries would establish the timing."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Fund a bid for one repeatable task only if a second buyer can pay for it.** Start with a defense logistics unit reconciling inventory across incompatible systems. Seek a funded opening where the incumbent leaves costly manual review in place. The pilot alone leaves both demand and dominance unresolved.\n\nAsk for the original requirement, dated selection and award records, usage logs and renewal terms. Who requested the pilot, what did it displace, and who can commit the next budget? Permission to compete, a pilot award and sustained field use establish different things (SKILL.md, “Follow the investment,” step 3).\n\nCompare similar units with and without the tool over the same period. Measure cost per correctly reconciled shipment, including review and repairs. Check whether staffing changes explain any gain. Require acceptable error rates and a positive margin after financing, integration and field support. Walk away if each installation requires rebuilding the software or the incumbent can bundle equivalent performance for less (SKILL.md, “Commission and delivery”).\n\nTrace financing into deployed capacity, then compare utilization, productivity and repeat orders across buyers against general credit growth. A boom could leave cheaper infrastructure available to entrants even if today’s leaders lose money (SKILL.md, “Follow the investment,” opening and step 2). The strongest reason to expand would be a second independently funded deployment reusing the first integration at lower cost.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "Award records and usage logs could establish procurement and deployment facts, but the founders’ public mission never enters the comparison. The answer contrasts credit growth with repeat orders and would exit if every deployment required a rebuild."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No. Leave the deployment date open.** An opening-day price tells us what investors paid for a stake in one firm that day. The same price could reflect expectations of future demand, easy credit, or profits in a protected niche. None establishes when businesses across the economy began reorganizing work around the technology. Even an investment that loses money can leave infrastructure that makes wider adoption cheaper (SKILL.md, “Follow the investment through a second purchase,” opening paragraph and step 2).\n\nI would use the trading date as a hypothesis and test it against records from before and after it. Start with buyers outside the originating industry. When did the common input become cheaper? When did those buyers acquire complementary equipment, train staff, change workflows and place repeat orders after subsidies ended? Compare actual use and productivity across successive groups of buyers and regions. Check when rules enabling wider use changed and whether unrelated assets rose on the same credit expansion (SKILL.md, “Follow the investment through a second purchase,” steps 1–2).\n\nIf those independent records show sustained, widespread changes around the opening, I would report that **period** as a plausible transition. If spending stayed within one vendor cluster, a narrower product cycle remains plausible. If adoption spread unevenly, report regional ranges and preserve the uncertainty about a common date.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer distinguishes one firm’s price on one day from a sustained economy-wide transition. It seeks dated evidence of complementary investment, workflow changes, repeat purchases and productivity across industries and regions."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Bid for one paid trial** if a U.S. defense unit struggles to reconcile reports across systems and its budget owner can buy a standalone solution. Favor units with little investment in an incumbent platform. Defer a platform build.\n\nPalantir insiders Karp and Zamiska describe a November 2011 field request, a 2016 ruling requiring consideration of commercial options, competition with Raytheon in March 2018 and an award in March 2019 (ch. 13). Steinberger adds that the Army had an existing system and future conflicts to plan for. The Marines faced less lock-in (chs. 6–7). Verify the rival’s award scope, user logs, operational gains and renewals separately. A pilot leaves all four uncertain.\n\nFinancing can leave cheaper infrastructure available to competitors even when investors lose money (Perez, ch. 7 §A, ch. 10 §§A–H). Compare valuations with actual capacity, productivity and repeat orders across buyers before inferring broad adoption. Check for vendor subsidies like those Steinberger describes in SPAC deals (ch. 9).\n\nRun identical cases through both workflows. Measure time, errors and total cost per accepted report, including review and corrections. Expand only if users sustain gains, the buyer renews unaided and a second unit can reuse the integration profitably after training and field support. Stop if incumbent bundling erases the savings.",
+          "unit_files": [
+            "SKILL.md",
+            "corporate-intelligence/method.md",
+            "innovation-venture/method.md",
+            "industry-market/method.md",
+            "references/reference-perez-technological-revolutions.md",
+            "references/reference-karp-zamiska-technological-republic.md",
+            "references/reference-steinberger-philosopher-in-the-valley.md"
+          ],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The insiders’ procurement chronology and Steinberger’s account of incumbent systems leave the founders’ public mission unstated. The answer checks valuations against repeat orders and unsubsidized renewal and stops if incumbent bundling erases savings."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No. Record the opening price as a market observation and leave the deployment date open.** Investors can bid up a stock in anticipation of resale gains while customers have yet to use the infrastructure those investments finance. Even a landmark demonstration of commercial potential would mark what Carlota Perez calls a “big-bang,” an early event identified in hindsight (ch. 2, pp. 8–15, ch. 7, pp. 71–73, ch. 10, §§A–H).\n\nIn Perez’s account, deployment begins as cheaper inputs, supporting networks and changes in institutions allow productivity gains to spread into established industries. The transition takes time. Even a crash can reprice shares without giving more buyers the means to purchase what firms can now produce (ch. 4, pp. 36–46, ch. 11, pp. 114–26).\n\nI would estimate a **transition interval for each region** using evidence independent of share prices. Track when financing or standards widened access, then compare repeat purchases, capacity utilization and output per hour across successive groups of buyers in unrelated industries. Sustained gains alongside changes in how those buyers work would support dating deployment. If orders remain concentrated among infrastructure vendors, installation remains plausible. Using a crash both to select and confirm the boundary would be circular (ch. 7, §C, ch. 15, §A).",
+          "unit_files": [
+            "SKILL.md",
+            "industry-market/method.md",
+            "references/reference-perez-technological-revolutions.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The opening price records investor expectations on one day while deployment unfolds across industries over a regional interval. Repeat purchases, utilization and sustained productivity gains would document diffusion."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-01-disagreement",
+        "kind": "disagreement",
+        "partition": "development",
+        "group": "dev-01-disagreement",
+        "prompt": "A rival calls a defense software pilot and a financing boom proof that a vendor like Palantir will dominate. What would justify competing?",
+        "criteria": {
+          "method": "Contrast the founders’ public mission with independent evidence on how contracts and deployments were won.",
+          "condition": "Separate capital phase from repeated demand and identify a reason to walk away."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      },
+      {
+        "id": "dev-01-inapplicable",
+        "kind": "inapplicable",
+        "partition": "development",
+        "group": "dev-01-inapplicable",
+        "prompt": "Can a single opening-day stock price date the deployment of a technological revolution?",
+        "criteria": {
+          "method": "Distinguish the level and time scale.",
+          "condition": "Specify missing diffusion evidence."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Fund a limited bid for one mission workflow. Defer a full platform build.** A pilot shows that one buyer will try the rival’s software. A financing boom may let the rival subsidize deployments for years. Neither tells us who controls the next purchase or what it costs to serve the next unit.\n\nFirst, find a mission owner who can name an unmet need and a contracting officer who can identify a funded route to production. Confirm that we can access the necessary data, obtain approval to deploy, and compete for that work separately. If the incumbent controls the interfaces, even a better product may need its permission to reach users.\n\nOffer a paid comparison against the current workflow on representative tasks. Agree in advance on a useful reduction in decision time, with no increase in consequential errors. Count integration, training, security review and ongoing field support. Test whether a second unit can adopt the same software with little additional engineering.\n\n**Expand if** the first buyer commits production funds, the second confirms repeatability, and expected margins cover those costs through a realistic procurement delay. Otherwise cap spending. If the rival converts trials into exclusive multi-unit contracts or bundles our feature at negligible cost, pursue a supplier role only if the terms leave a viable margin. Walk away if they don’t.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The proposed buyer and procurement checks omit the founders’ public mission and any comparison with an independent account of past wins. The answer separates financing for subsidized trials from funded repeat use and exits if bundling leaves no viable margin."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No.** Use the opening price to date a market event. Report the onset of deployment as a range of years supported by evidence of widespread use.\n\nDeployment begins when firms across the economy start reorganizing production around a technology whose infrastructure has been built during installation. Investors can bid up a pioneering firm's shares in anticipation of that transition while most businesses still use the old methods. Conversely, a firm can go public years after its customers have adopted the technology. Even the size of an opening-day premium requires a comparison with the offer price.\n\nTo estimate the transition, track when firms outside the pioneering sector invest in complementary equipment, change working practices and sustain adoption. Look for productivity gains across those industries, allowing for a lag as firms learn. Check whether financing has shifted from speculation in the technology itself toward investment in its productive uses. A market crash or a change in regulation may help explain that shift, but neither dates it on its own.\n\nIndustries and countries may cross the threshold at different times. If independent records show a broad, sustained shift concentrated around the opening, I would use that date as a convenient historical marker and state the geographic scope. The records would justify the choice.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer separates a single firm's opening day from years of economy-wide reorganization. Complementary investment, sustained adoption and productivity across other industries would establish the timing."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Fund a bid investigation. Defer a platform build.** Target a defense unit whose analysts still reconcile reports manually and whose budget owner can buy that workflow separately.\n\nA pilot leaves open who requested it, what it displaced and whether operators kept using it. Obtain the dated solicitation, selection decision and award separately. Establish whether challengers can bid. Ask operators for usage logs and compare time, corrections and missed threats per accepted report against the existing process on comparable cases. Confirm a renewal from the operating budget (SKILL.md, “Follow the investment through a second purchase,” point 3).\n\nKarp and Zamiska’s defense ethic could attract engineers (preface and ch. 3). Switching costs or service-specific requirements could explain a win. Seek independent buyer testimony. In New Orleans, analyst Jeff Asher reported sparse use in his unit and cited prosecutions as another explanation for falling violence (Steinberger, ch. 7, summarized in SKILL.md, “A disputed result”). That dispute cautions against inferring impact here.\n\nFinancing could reflect easy credit. Trace proceeds into deployed capacity and compare utilization and repeat orders across buyers as subsidies expire (SKILL.md, point 2).\n\n**Bid if** a second unit will pay for substantially the same integration, margins survive financing, customization and field support, and buyers still save after switching even if the incumbent bundles the feature free. Otherwise pass.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "The answer describes the defense ethic, but Asher's testimony concerns use and impact after adoption. It proposes obtaining procurement records and gives no independent evidence explaining how the vendor secured a contract or deployment. It distinguishes easy credit from repeat orders and would pass if switching costs or bundling defeated buyer savings."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No. Leave the deployment date open.** An opening price records what investors paid for a claim on one firm’s future earnings. The same price could reflect abundant credit, expectations of a profitable niche or confidence that a technology will spread widely. It cannot distinguish among them. Investors may anticipate adoption or discover it years after buyers have reorganized their work (SKILL.md, “Follow the investment through a second purchase,” opening paragraph and step 2).\n\nTo estimate a deployment window, trace a common input’s falling cost into industries beyond its suppliers. Compare when successive groups of buyers in different regions installed complementary equipment, trained staff, changed workflows and placed repeat orders after subsidies ended. Check actual utilization and productivity against the previous method. Capacity sitting idle would weaken the case for deployment even during a stock boom (same section, steps 1–2).\n\nI would assign a provisional window if independent operating records showed sustained use spreading across industries and the necessary rules and institutions had changed. Compare that timing with credit conditions in unrelated sectors. If the evidence remains confined to one vendor cluster, a product cycle still fits. Even if the window includes opening day, the operating records would supply the date (same section, steps 1–2).",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "One firm's opening price can precede or lag economy-wide adoption by years. The answer asks for cross-industry records of complementary investments, sustained use, repeat orders and productivity over successive buyer cohorts."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-01-disagreement",
+          "answer": "**Bid for one paid trial** where a U.S. defense unit still reconciles reports manually and has little invested in an incumbent. First confirm data access, a procurement route and a budget owner able to fund production.\n\nPalantir’s leaders describe defense as an engineering duty. That may attract engineers willing to serve in Kandahar (Karp and Zamiska, preface, chs. 3, 13). Steinberger reports a field need for usable maps and an Army investment in existing software the Marines lacked (chs. 6–7). That difference could explain adoption even with identical supplier commitment.\n\nA 2011 Army user request preceded a 2016 ruling requiring consideration of commercial options, March 2018 selection of Raytheon and Palantir to compete and Palantir’s March 2019 award (Karp and Zamiska, ch. 13). The hypothetical pilot leaves routine use, incremental benefit and renewal unproven.\n\nInvestors seeking tradable gains can finance capacity rivals also use. Easy credit could explain the boom. Leave the industry phase open pending productivity gains and repeat orders across sectors (Perez, ch. 7 §A, chs. 10–12).\n\nCompare cost and time per analyst-approved report against manual work at equal accuracy. Expand only after a renewal and a second unsubsidized sale demonstrate profitable reuse of data connectors after integration, training and field support costs. Walk away if incumbent bundling erases the savings.",
+          "unit_files": [
+            "SKILL.md",
+            "corporate-intelligence/method.md",
+            "innovation-venture/method.md",
+            "industry-market/method.md",
+            "references/reference-karp-zamiska-technological-republic.md",
+            "references/reference-steinberger-philosopher-in-the-valley.md",
+            "references/reference-perez-technological-revolutions.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer contrasts the engineering duty with Steinberger's evidence of map needs and unequal incumbent investment that could shape which service would buy and deploy the software. It traces the competitive award separately. Easy credit could finance capacity without repeat sales, and incumbent bundling that eliminates savings would end the bid."
+        },
+        {
+          "id": "dev-01-inapplicable",
+          "answer": "**No.** Record the opening price as a financial observation and leave the deployment date open. The price tells us what investors paid for a claim on one company. Even a spectacular debut could reflect expectations of resale gains while much of the infrastructure financed during installation still stands idle (Carlota Perez, *Technological Revolutions and Financial Capital*, ch. 7 §A, pp. 71–73, and ch. 10 §§A–H).\n\nEven Perez’s “big bang” dates mark demonstrations of potential selected in hindsight. The 1908 Model T preceded Ford’s full moving assembly line by five years (ch. 2, pp. 10–12). Deployment begins as complementary skills, infrastructure, financing and rules enable wider markets and productivity gains across industries. The transition takes time, and even a crash cannot accomplish it on its own (ch. 4, pp. 36–46, and ch. 11, pp. 114–26).\n\nI would estimate a transition interval for a particular economy if independent records showed established firms in unrelated sectors reorganizing work, renewing purchases after subsidies ended and sustaining productivity gains as access to credit or standards improved. Compare early and late adopters across regions and check for a general credit boom. If gains remain concentrated among the original vendors, a narrower product cycle remains plausible.",
+          "unit_files": [
+            "SKILL.md",
+            "industry-market/method.md",
+            "references/reference-perez-technological-revolutions.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer separates a single firm's debut valuation from a gradual transition across an economy. It calls for regional and cross-industry evidence of workflow changes, renewed purchases after subsidies and sustained productivity gains."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-01-apply",
+        "kind": "apply",
+        "partition": "final",
+        "group": "fin-01-apply",
+        "prompt": "Price a public cloud substitute where infrastructure is expanding but implementation hours still rise.",
+        "criteria": {
+          "method": "Distinguish financing from realized use.",
+          "condition": "Name a cost that reverses the bid."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-01-apply",
+          "answer": "Quote the cloud substitute per completed workload at an agreed service level. Charge separately for implementation. Offer a fixed fee for a defined migration after a short paid assessment, with capped hourly charges for approved changes.\n\nSet the buyer’s ceiling by comparing both options over the same contract term. Deduct switching costs, retained staff time and expected disruption from the cost of the best viable alternative. Leave the buyer a reason to switch. For example, if the alternative costs $100,000, switching consumes $15,000 and the buyer requires $10,000 in savings, the combined quote can reach $75,000. A $30,000 implementation fee leaves $45,000 for usage at forecast volume. These figures illustrate the calculation.\n\nCheck that the quote covers incremental infrastructure, support and implementation costs, including the value of scarce engineering time diverted from other work. If it fails that test, narrow the scope or decline.\n\nExpanding infrastructure may lower compute costs. Rising total hours could simply reflect more deployments. Track hours per comparable deployment, engineer rates, utilization and actual cloud bills. If hours per deployment rise enough, the delivered price may increase even as compute gets cheaper. If repeatable migrations cut hours, lower the setup fee. Reprice usage when measured unit costs or competing offers change.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "Utilization and cloud bills measure realized use, but the answer addresses capacity and operating costs without identifying financing. It calls for narrowing or declining if implementation and other incremental costs exceed the quote."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-01-apply",
+          "answer": "Offer a capped pilot to buyers with repeatable workloads and standard integrations. Hold off on a flat subscription. Expanding capacity may lower compute costs, while rising implementation hours can erase the saving. Measure hours per comparable deployment to distinguish more orders from more customization (SKILL.md, “Follow the investment through a second purchase,” steps 1–3).\n\nAssume a U.S. agency replacing its public cloud provider for 100,000 batch jobs in year one. These figures illustrate a bid, pending actual invoices and time logs.\n\n- The agency can avoid $100,000 in incumbent spending. Migration, review and repairs cost it another $10,000 under our offer. Its break-even price is $90,000.\n- Our fully loaded implementation costs 400 hours at $100, plus $20,000 for infrastructure, retries and support. A 20% gross margin requires $75,000.\n- Quote $50,000 on deployment acceptance plus $0.25 per accepted job. At the assumed volume the agency saves $15,000. Failed runs are free (SKILL.md, “Commission and delivery,” paragraph 2).\n\nBefore committing, verify avoidable spend after incumbent bundle discounts and time the next comparable installation. At 520 hours our required price reaches the buyer’s ceiling. Decline that scope unless reusable integrations reduce labor. Offer a lower renewal rate only after confirming recurring support costs and actual usage.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "Accepted jobs and verified usage establish use. Deployment fees and capacity expansion describe pricing and supply, leaving financing unexamined. At 520 labor hours the required price meets the buyer’s ceiling and triggers rejection of that scope."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-01-apply",
+          "answer": "**Offer a paid one-year pilot at $35 per accepted report**, conditional on 1,000 reports. Assume a U.S. city IT director can switch a standardized reporting workflow from public cloud at renewal. All figures illustrate the pricing decision.\n\nAt equal accuracy and turnaround, assume the city can avoid $50,000 annually in cloud, operations and correction costs. Allow $10,000 for its migration, training, review and repairs. That leaves a $40 ceiling per accepted report. Our quote saves $5,000. Failed runs earn nothing.\n\nAssume $10,000 for hosting and support plus 200 integration hours at $100 fully loaded. That leaves $5,000 before overhead. At 250 hours the contribution disappears. Decline if the incumbent bundles reporting cheaply enough to erase savings or implementation reaches that threshold.\n\nExpanding capacity alone establishes neither cheaper compute nor widespread productivity gains. Standards and skills matter (Perez, ch. 4, pp. 36–46). Field engineers can uncover workflow needs (Karp and Zamiska, ch. 13, Kandahar), while customization can impede repeat sales even with remote updates available (Steinberger, ch. 5, Metropolis, and ch. 8, Apollo).\n\nBefore scaling, compare hours per matched rollout as well as total hours. Require a second city to reuse the connectors profitably and verify actual use and an unsubsidized renewal.",
+          "unit_files": [
+            "SKILL.md",
+            "industry-market/method.md",
+            "innovation-venture/method.md",
+            "references/reference-perez-technological-revolutions.md",
+            "references/reference-karp-zamiska-technological-republic.md",
+            "references/reference-steinberger-philosopher-in-the-valley.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "It distinguishes expanded capacity from demonstrated gains and separately checks actual use and whether renewal depends on subsidy. It declines the bid at 250 integration hours when labor absorbs the contribution."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,15 @@
+.DS_Store
+._*
+.idea/
+.vscode/
+__pycache__/
+*.tmp
+*.swp
+.env*
+*.epub
+*.pdf
+*.docx
+*.zip
+/extractions/
+/work/
+/tmp/

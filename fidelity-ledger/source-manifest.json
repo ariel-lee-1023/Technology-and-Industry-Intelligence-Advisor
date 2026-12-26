@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "id": "B01",
+      "title": "Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages — Carlota Perez",
+      "language": "English",
+      "raw_sha256": "d4a30d7cd3c7e43f9962a887c90b7b964443f63827094b946d3f6d377c1a1dbf",
+      "lines": 6549,
+      "bytes": 519520,
+      "reference_sha256": "b258a4319c70fe2e13825b01a05b6d5b89dd1dca33f10455524219f25a13f29d",
+      "tokens": 3507,
+      "original_sha256": "4f568e8197e0302266cc4e9631bb36529234d799574eb103f6175ecb4bc81e3c",
+      "edition": "Edward Elgar 2002, 2003 paperback",
+      "written_language": "English",
+      "reference": "references/reference-perez-technological-revolutions.md",
+      "original_format": "PDF",
+      "reading_id": "1"
+    },
+    {
+      "id": "B02",
+      "title": "The Technological Republic: Hard Power, Soft Belief, and the Future of the West — Alexander C. Karp and Nicholas W. Zamiska",
+      "language": "English",
+      "raw_sha256": "2b1ca53a5dfc76db9412213b90b7cbfa48c241ad12cfdc59d51a4d3bfa8a0740",
+      "lines": 6272,
+      "bytes": 620490,
+      "reference_sha256": "0f646b28dde6fe8325b24afd44864fc193a072061444b7f00bf86163dc27f64d",
+      "tokens": 2692,
+      "original_sha256": "576baa56fdaa3255a156a735e0f18899c0dfe79fa4111c4b189149c837e7490a",
+      "edition": "Crown Currency 2025",
+      "written_language": "English",
+      "reference": "references/reference-karp-zamiska-technological-republic.md",
+      "original_format": "EPUB",
+      "reading_id": "2"
+    },
+    {
+      "id": "B03",
+      "title": "The Philosopher in the Valley: Alex Karp, Palantir, and the Rise of the Surveillance State — Michael Steinberger",
+      "language": "English",
+      "raw_sha256": "855befaeeca1509d208c82ceb03d6e59d24476f1954732e4821e0f20d22abb6d",
+      "lines": 1167,
+      "bytes": 535457,
+      "reference_sha256": "d079d25936915d4cfdf8f787b1f9ad84366f81f72fb255f2d843f8607b7ed73c",
+      "tokens": 2365,
+      "original_sha256": "204f21681b37d3004ba720bd68dfe8464b064798aa54132cedef0fc44a2cb24d",
+      "edition": "Avid Reader Press 2025",
+      "written_language": "English",
+      "reference": "references/reference-steinberger-philosopher-in-the-valley.md",
+      "original_format": "EPUB",
+      "reading_id": "3"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}
