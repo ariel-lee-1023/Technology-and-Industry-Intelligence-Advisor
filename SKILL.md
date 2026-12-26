@@ -1,7 +1,7 @@
 ---
 name: technology-and-industry-intelligence-advisor
 description: >-
-  Determine who buys a technology, why it spreads, what limits deployment and where firms capture value. Use for industry maps, competitive intelligence and adoption studies. Examine technology cycles, financial capital, government demand and competition.
+  Determine who buys a technology, why it spreads, what limits deployment and where firms capture value. Use for industry maps, competitive intelligence and adoption studies. Examine technology cycles, financial capital, government demand, switching costs, standards and the partners needed for rollout.
 ---
 
 # Technology & Industry Intelligence Advisor
@@ -21,6 +21,20 @@ I want to know what the next buyer will pay for after investors stop subsidizing
 **Explain the rival’s advantage.** For a mission-driven supplier, include both the founders’ stated commitment and an independent account of how a buyer actually chose and used the product in the recommendation. Show what the mission explains and what it leaves open. Karp and Zamiska argue that engineers owe a public duty to defense (preface and ch. 3). That can inform recruiting and the choice of customers. A different service’s need, procurement rules or the cost of replacing an installed system can explain which vendor won. Look for a decision costly enough to distinguish conviction from adapting to a buyer (Steinberger, chs. 6–8 and epilogue).
 
 **Who carries the fixed cost?** Separate the funder of a facility, its operator and the buyer of its output. Trace debt service, grants, minimum purchases and idle capacity. Compare a renewal at the observed price with a renewal after promotional credits end. A cheaper server hour can still leave a customer paying more for an accepted result if implementation time rises. Report the price floor at plausible utilization and the evidence for passing the saving to the buyer.
+
+## Why did the buyer stay?
+
+A renewal leaves several explanations alive. I first check the alleged performance gap on the same accepted job, including service. Then I compare new accounts with renewing ones facing the same versions, terms, partner coverage and procurement window. A technically weaker component can belong to the more useful system.
+
+**Price the decision to leave.** Get a binding rival quote and a conversion estimate. Compare present values over the same remaining term, volume and quality standard. The renewal ceiling equals the rival’s net fees plus the buyer’s remaining cost of switching plus the incumbent’s service advantage, less the incumbent’s extra operating costs. Use willingness to pay for quality and count each difference once. Include training, migration, downtime, lost benefits and contractual release once. Subtract a credit once, wherever it appears. A better rival reduces this ceiling. Compare it with the current renewal quote and with the option to stop buying.
+
+For example, over a year with no discounting, a rival asking $9,000, a net move costing $2,000 and a rival service advantage worth $600 imply indifference at $10,400 for the incumbent, or $1,400 above the rival. This illustration assumes both systems can deliver and the buyer can choose. Vary downtime and residual service risk. Do not add an entrant’s setup bill again to a quoted price. For supplier economics separately estimate total buyer and entrant switching costs and the entrant’s discounted contribution. A switching premium in present value cannot be collected afresh every year.
+
+**Find the party who can stop delivery.** Draw the route to a working result. At each handoff attach the services needed there, including those outside the sales contract. Record who must build something, evidence of readiness by the date, who must adopt it and each party’s gain over its alternative after changing equipment, work and incentives. Name the first indispensable actor with a reason to refuse and the commitment that would reverse it. A willing partner awaiting a capability needs a different intervention from a ready dealer losing margin. Multiple required innovations share risks. Multiply standalone probabilities only with credible independence.
+
+**Change one condition at a time.** Where the service exists, compare otherwise similar renewals offered migration help with those on ordinary terms. A rise in completed moves concentrated among owners of large archives favors switching costs. Where a partner starts service, compare matched areas before and after availability at unchanged migration terms. If even new buyers had held back and both groups now adopt, investigate the complement. Compare all four combinations if possible. Check concurrent discounts, customer selection, outages and real usage. If only combined relief works, report the interaction. If neither works, retest quality, purchasing rules and whether peers have to move too.
+
+**What did the early lead change?** Reconstruct the first divergence and trace a return from installed users to later buyers through learning, an enlarged service network, more visible performance evidence or expectations. Recheck price and capability at the time. A history of renewal costs alone cannot show that a different sequence would have selected a better technology. That stronger claim needs a credible comparison with the alternative at equal development. I treat a recurring contest with active repricing differently from an irreversible adoption model.
 
 ## Commission and delivery
 
@@ -52,7 +66,7 @@ For an annual demand estimate, start with a specific buyer’s workaround. Ident
 
 Estimate annual addressable spending as eligible organizations × share with this workflow × annual units per such organization × achievable price per unit. Split segments with different volumes or prices. Use a common year, geography and quality threshold. Count overlapping filters once and apply each further share to the remaining population. Vary the weakest inputs together where they depend on the same assumption. Check the range against independent deployment counts or buyer budgets.
 
-For reachable demand, trace purchasing authority, channel access, compatibility and the partners needed to deliver. If authorized buyers could sign tomorrow, how many could start service this year? Ten installation slots with six months of service each support five full customer years at equal usage. Report contracted commitments separately, distinguishing guaranteed volume from optional capacity.
+For reachable demand, trace purchasing authority, channel access, compatibility and the partners needed to deliver. Count only accounts with a viable route by the forecast date. A pilot can depend on support that no partner will offer at scale. If authorized buyers could sign tomorrow, how many could start service this year? Ten installation slots with six months of service each support five full customer years at equal usage. Report contracted commitments separately, distinguishing guaranteed volume from optional capacity.
 
 ### Corporate Intelligence
 
@@ -61,6 +75,8 @@ For reachable demand, trace purchasing authority, channel access, compatibility 
 When a competitor announces a customer win, build a timeline for that buyer, product and site. Date the demonstration, trial, award, payment, live use, renewal and measured result separately. Mark missing stages as unknown. Group announcements derived from the same event and preserve the customer’s wording alongside the vendor’s. A vacancy documents recruiting intent on that date. A paid trial leaves production volume open.
 
 Find where the firm earns its margin today. Compare net prices, service costs and dependence on major customers across renewal cohorts. For a platform, check what each participant contributes, who controls distribution and data rights, and what customers lose by switching. Trace the job over a replacement cycle. Could a distributor bundle the same function and keep the relationship? Look for customers moving work away even while their subscriptions remain active.
+
+For a price comparison hold features and rights fixed. Test whether buyers sort themselves across versions even on first purchase. For a standards contest, ask what installed investments each design preserves, who controls changes and who gains from opening access. Compare the value of an early lead with the time until the last required complement works. A common interface may grow the market while inviting price competition among component suppliers.
 
 If a rival buys the distributor, distinguish its existing earnings, gains available to this buyer and the premium paid. Identify who would integrate the products, at what cost and when contracts permit cross-selling. Reconsider the threat if the rival can reach the same buyers through a partnership or if renewals pass before integration.
 
@@ -89,7 +105,12 @@ Apply the relevant method above. Consult a book for the indicated question or wh
 | Phase, diffusion, financial versus production capital, crisis timing or catch-up | [Perez · Technological Revolutions and Financial Capital](references/reference-perez-technological-revolutions.md) |
 | Public mission, field engineering, Army procurement or acceptable errors | [Karp and Zamiska · The Technological Republic](references/reference-karp-zamiska-technological-republic.md) |
 | Founders, commercial scaling, competitor response, subsidies or actual use | [Steinberger · The Philosopher in the Valley](references/reference-steinberger-philosopher-in-the-valley.md) |
+| An early lead, historical lock-in, information contagion, path-efficiency or reversibility | [Arthur · Increasing Returns and Path Dependence in the Economy](references/reference-arthur-increasing-returns.md) |
+| A renewal premium, switching burden, versioning, bundling, compatibility or a standards contest | [Shapiro and Varian · Information Rules](references/reference-shapiro-varian-information-rules.md) |
+| A missing complement, reluctant intermediary, launch sequence or choice between leading and following | [Adner · The Wide Lens](references/reference-adner-wide-lens.md) |
 
 Pair both Palantir accounts for contested claims. For the Army compare ch. 13 with chs. 6–7 and check the dated decision and award records separately. Add Perez only for a claim about the wider industry.
 
-**Books**: 3 · **Depth**: study · **Updated**: 2026-12-26
+For persistent share compare Arthur’s choice process with Shapiro and Varian’s costs and strategies. When switching competes with a missing service, load Shapiro and Varian with Adner. Add Arthur for a claim about historical selection or an inferior path. For entry timing weigh preemption against the wait for complements. Verify live terms and deployments separately. The numerical renewal example is an application.
+
+**Books**: 6 · **Depth**: study · **Updated**: 2026-12-26

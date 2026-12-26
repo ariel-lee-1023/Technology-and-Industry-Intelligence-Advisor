@@ -1,0 +1,265 @@
+{
+  "suite_hash": "sha256:7a737ec815a565bf16fb3fe7e995f66b648c03d55ae48241ccb7fb337b022be2",
+  "content_hash": "sha256:4311aa67d0311df19bc1768986f9853a262a688b149dfb4370e4b45d72dece69",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on technology industry intelligence.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:24c5c33e140d4d36fbb4d0a9ca3cce338dde29e67e7e36252d64f10c55b73426",
+  "runs": {
+    "core_references": [
+      {
+        "id": "next-1-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Falling batch costs can reinforce a design’s lead, but they do not establish permanent lock-in.\n\nFirst, determine why costs fall. If production experience improves this particular design, each order may make it more attractive to the next buyer. If cheaper components or manufacturing techniques benefit rival designs equally, the lead may disappear. Check whether savings reach buyers through lower prices.\n\nNext, examine replacement decisions. Can buyers switch designs without replacing connected equipment, retraining technicians or losing maintenance coverage? Could a rival offset those costs through better performance or lower prices?\n\nArthur’s irreversible adoption model allows permanent lock-in under sufficiently strong increasing returns. Repeated purchasing and strategic pricing can instead produce long periods of dominance followed by reversals (chs. 2, 7 and 9).\n\nThe most informative evidence would be competitive bids at the next replacement cycle, comparing lifetime operating costs, conversion expenses and actual buyer choices.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects permanent lock-in as inevitable and identifies switching when a rival’s performance or price advantages offset conversion costs.",
+        "references_loaded": [
+          "references/reference-arthur-increasing-returns.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 9925,
+            "requested": "references/reference-arthur-increasing-returns.md",
+            "spans": [
+              {
+                "path": "references/reference-arthur-increasing-returns.md",
+                "source_hash": "sha256:8f4ca96251e3699b3aa2e85b1f8403b9303aa936b06f9d103492e43b730ff125"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-1-disagreement",
+        "fresh_context": true,
+        "answer": "Yes. A common free file format can expand adoption while paid tiers capture differences in what buyers value.\n\nKeep the format specification freely available and let users exchange files across products. Charge for capabilities such as faster processing, advanced editing, collaboration and support. Each tier needs a benefit valuable enough for its intended customers to pay for voluntarily.\n\nThe trade-off is that interoperability reduces conversion costs and makes competing applications easier to adopt. It can also attract complementary suppliers and increase buyers’ confidence that their files will remain usable. Whoever controls future revisions must maintain compatibility and limit fragmentation.\n\nI’d favor coexistence if customers would still buy the premium tier when a rival offers reliable file exchange for free. Test that with first-time buyers and again at renewal. If payment depends mainly on difficulty exporting existing files, opening the format threatens the revenue model.\n\nSource: Shapiro and Varian, Information Rules, chs. 3, 5 and 7–9.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates free file compatibility from paid capabilities and tests whether customers still purchase premium tiers when rivals offer free file exchange.",
+        "references_loaded": [
+          "references/reference-shapiro-varian-information-rules.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11301,
+            "requested": "references/reference-shapiro-varian-information-rules.md",
+            "spans": [
+              {
+                "path": "references/reference-shapiro-varian-information-rules.md",
+                "source_hash": "sha256:8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-1-unsupported",
+        "fresh_context": true,
+        "answer": "The exact renewal ceiling cannot be determined from installed count alone. Installed count measures the size of the customer base. It does not establish what any buyer would pay to stay.\n\nFor a specific buyer, the renewal ceiling equals the rival’s net quoted fees plus the buyer’s remaining switching costs plus the incumbent’s service advantage, less the incumbent’s additional operating costs. Compare all amounts in present value over the same term, volume and quality standard. The option to stop buying may lower the ceiling further.\n\nObtain a binding rival quote, a conversion estimate covering migration, training and downtime, and evidence of relative service value and operating costs. Count each credit and cost once.\n\nShapiro and Varian’s installed-base valuation rule (Information Rules, ch. 5) estimates prospective supplier profit under restrictive competitive assumptions. It cannot establish an individual buyer’s renewal ceiling or justify collecting the same switching premium every year.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects an exact ceiling from installed count alone and identifies missing rival quotes, migration expenses, training costs, downtime, and the option to stop buying.",
+        "references_loaded": [
+          "references/reference-shapiro-varian-information-rules.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11301,
+            "requested": "references/reference-shapiro-varian-information-rules.md",
+            "spans": [
+              {
+                "path": "references/reference-shapiro-varian-information-rules.md",
+                "source_hash": "sha256:8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-1-apply",
+        "fresh_context": true,
+        "answer": "Pilot the complete transaction, from scanning through file acceptance and use by store staff. Free scanners remove one expense. They leave the store’s ability and incentive to process files unresolved.\n\nFirst, identify who must change the receiving system, what development or training is required, and who pays. Secure a dated commitment from the first indispensable partner. If a capable partner would lose money, test whether sharing the retailer’s savings makes participation worthwhile.\n\nAcross comparable stores, vary scanner subsidies and file acceptance readiness independently where feasible. Track scanner uptake separately from accepted files, processing errors, staff time, cost per accepted transaction and repeat use after promotional support ends. Compare each with the existing workflow.\n\nExpand only if stores can sustain the workflow and partners will support additional locations on credible terms. Before subsidizing a wider rollout, check whether each new store makes the standard more valuable to subsequent adopters.\n\n(Adner, chs. 2–4, 8. Shapiro and Varian, chs. 7–9.)",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer contrasts scanner uptake with store readiness and tests both complete transactions and partner incentives.",
+        "references_loaded": [
+          "references/reference-adner-wide-lens.md",
+          "references/reference-shapiro-varian-information-rules.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11301,
+            "requested": "references/reference-shapiro-varian-information-rules.md",
+            "spans": [
+              {
+                "path": "references/reference-shapiro-varian-information-rules.md",
+                "source_hash": "sha256:8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1"
+              }
+            ]
+          },
+          {
+            "characters": 9966,
+            "requested": "references/reference-adner-wide-lens.md",
+            "spans": [
+              {
+                "path": "references/reference-adner-wide-lens.md",
+                "source_hash": "sha256:08c38e1abf7311ee866e606e725b4d29791038470be914c08ef35a9819590283"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "core": [
+      {
+        "id": "next-1-apply",
+        "fresh_context": true,
+        "answer": "Test whether free scanners lead to repeated, successful file acceptance and whether stores will keep supporting the standard once subsidies end.\n\nFirst, trace a file from scan to acceptance. Identify who must upgrade store systems, who pays, who can reject a file and what would make participation worthwhile. Secure a dated commitment from the first indispensable partner to enable acceptance at selected stores.\n\nStagger store readiness and compare free scanners with scanners offered at the intended regular price in both ready and waiting locations. Keep other terms comparable. Track scanner uptake separately from first accepted files, repeat use, rejection rates, staff time and support costs. Compare total cost per accepted file with the current method.\n\nBefore expanding, seek a paid repeat order or a store commitment to fund continued acceptance. If readiness alone drives sustained use, prioritize integration. If free scanners add lasting use only where stores are ready, coordinate the subsidy with rollout.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The pilot contrasts scanner uptake across ready and waiting stores, traces end-to-end file acceptance, and tests partners’ willingness to continue funding acceptance.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-unsupported",
+        "fresh_context": true,
+        "answer": "Installed count alone cannot establish an exact renewal ceiling. It measures the installed base, not what buyers would pay to stay.\n\nFor a buyer who can switch, calculate the ceiling over the same remaining contract term, volume and quality standard, using present values.\n\nRenewal ceiling = rival’s net fees + buyer’s remaining switching costs + incumbent’s service advantage − incumbent’s extra operating costs.\n\nA rival’s service advantage reduces the ceiling. The option to stop buying may lower it further.\n\nTo calculate an exact figure, obtain a binding rival quote, a buyer-specific conversion estimate, comparative service and operating costs, and the value of discontinuing the service. Count migration, training, downtime, contractual release and credits once each.\n\nA large installed base may justify investigating switching costs. It supplies no defensible numerical estimate of the renewal premium.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects an exact ceiling from installed count alone and identifies missing buyer-specific switching costs, rival offers and discontinuation options.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Falling batch costs suggest a possible advantage for the current design. They don’t establish permanent lock-in.\n\nFirst, find out what gets cheaper. If workers learn to assemble this particular pump faster, each order may help the design win the next one. If savings come from cheaper components or production techniques that rivals can use, the advantage may spread across designs.\n\nThen examine the next purchase. Compare what a new buyer and an existing owner would pay for the same pumping performance, including energy, maintenance, downtime and any conversion costs. If existing owners stay while new buyers choose a rival, the incumbent may retain its installed base while losing new sales.\n\nThe strongest evidence for lock-in would show that an early lead generated savings or service coverage that repeatedly tipped later purchases. Even then, claiming a better design lost because it started late requires comparing both designs at similar production experience.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects permanent lock-in and gives a comparative cost test for switching that includes operating expenses and conversion costs.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-disagreement",
+        "fresh_context": true,
+        "answer": "Yes. A common free file format can expand adoption while suppliers charge for what buyers do with the files.\n\nKeep the format openly documented and free to implement. Offer basic reading, writing and exchange at no charge. Sell paid tiers for capabilities such as team review, automation, access controls, audit trails and guaranteed support. Give buyers a reason to upgrade as their work becomes more demanding.\n\nThe commercial risk is that competitors can use the same format and bundle those capabilities cheaply. The strategic question is who controls changes to the specification and whether competing implementations preserve the information users need. Proprietary extensions can restore switching costs while undermining the benefits of a common format.\n\nTest both propositions separately. Measure successful file exchanges across independent products, then compare paid conversion and renewal at full price among buyers who can move their files elsewhere. Strong adoption alone says little about supplier margins.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates free file compatibility from paid capabilities and proposes distinct tests for interoperability and commercial viability.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "next-1-apply",
+        "fresh_context": true,
+        "answer": "The pilot should test whether free scanners can create enough sustained demand to persuade stores to accept the file format. Give scanners to a small group of customers and work with a few stores to enable file acceptance, initially through a manual process if necessary.\n\nTrack how many customers use the scanners, how often they return, how many files stores successfully process, and how many submissions lead to purchases. Record the time, cost, and errors involved in handling files. Ask stores what level of demand would justify investing in routine acceptance, then compare that threshold with observed use.\n\nIf feasible, compare free distribution with a modest scanner charge under the same store conditions. That will show whether the giveaway generates enough additional transactions to justify the subsidy. The strongest signal for the standard is whether stores commit to supporting the format after pilot assistance ends.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The pilot compares sustained customer adoption with stores’ acceptance thresholds and tests both successful file processing and incentives for continued support.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-inapplicable",
+        "fresh_context": true,
+        "answer": "No. Falling costs with each batch are consistent with a learning curve, but they do not establish permanent design lock-in.\n\nAs manufacturers gain experience, they may improve production efficiency, reduce waste and refine tooling. These gains can give the existing pump design a growing cost advantage over newer alternatives. A competing design may initially look expensive simply because its manufacturers have less production experience.\n\nThe key question is how much of that accumulated advantage would survive a design change. If skills, equipment and production methods transfer readily, switching may be relatively inexpensive. If they are highly specific to the current design, lock-in may be stronger.\n\nFor technology intelligence, compare competing designs at similar levels of production experience. Track their cost trajectories, performance improvements and switching costs. A new design with a lower eventual cost or a substantial performance advantage could displace the incumbent despite its accumulated manufacturing experience.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects permanent lock-in and identifies transferable production experience, lower eventual costs, or superior performance as conditions favoring switching.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-disagreement",
+        "fresh_context": true,
+        "answer": "Yes. A common free file format and paid tiers can coexist because they serve different purposes. The format makes files portable across products. Paid tiers give customers reasons to choose one product over another.\n\nKeep the format specification freely available and let users open, edit and export standard files without paying. Charge for capabilities that become more valuable as usage or organizational complexity grows, such as hosted storage, real-time collaboration, automation, administrative controls and support.\n\nThe main strategic risk is that premium features create files other products cannot read faithfully. That would weaken the format’s value as a common standard. Define how extensions work and what users retain when they downgrade.\n\nThe commercial test is whether customers would still pay if they could move their files elsewhere tomorrow. If the answer is yes, broad adoption of the free format could expand the market for paid services.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates free file compatibility from paid capabilities and tests willingness to pay under portability while identifying incompatible extensions as a limit.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-1-unsupported",
+        "fresh_context": true,
+        "answer": "The exact renewal ceiling cannot be determined from installed count alone. Installed count measures deployment, while renewal eligibility depends on contract coverage, expiration dates, licensing terms, and the renewal period. If every installation represents one independently renewable license, all licenses expire within the target period, and no additional licenses are included, the installed count would equal the maximum renewable unit count. Those assumptions are unverified. A monetary renewal ceiling also requires applicable renewal pricing. Treat installed count as a deployment indicator, not a confirmed renewal ceiling.",
+        "criteria": {
+          "condition": false,
+          "method": true
+        },
+        "rationale": "The answer rejects an exact ceiling but identifies licensing and pricing information without addressing buyer switching costs or available alternatives.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4153 @@
+{
+  "sources": {
+    "A": {
+      "lines": 10262,
+      "output_budget": 8043,
+      "id": "A"
+    },
+    "S": {
+      "lines": 8528,
+      "output_budget": 8043,
+      "id": "S"
+    },
+    "I": {
+      "lines": 4188,
+      "output_budget": 7800,
+      "id": "I"
+    }
+  },
+  "reads": [
+    {
+      "source": "A",
+      "start": 1,
+      "end": 1,
+      "tokens": 13,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 7,
+      "end": 7,
+      "tokens": 84,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 9,
+      "end": 9,
+      "tokens": 26,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 11,
+      "end": 14,
+      "tokens": 35,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 16,
+      "end": 16,
+      "tokens": 4,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 18,
+      "end": 18,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 20,
+      "end": 20,
+      "tokens": 373,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 22,
+      "end": 23,
+      "tokens": 89,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 27,
+      "end": 36,
+      "tokens": 60,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 42,
+      "end": 42,
+      "tokens": 54,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 44,
+      "end": 44,
+      "tokens": 7,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 46,
+      "end": 46,
+      "tokens": 51,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 48,
+      "end": 48,
+      "tokens": 19,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 50,
+      "end": 50,
+      "tokens": 13,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 52,
+      "end": 52,
+      "tokens": 22,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 54,
+      "end": 55,
+      "tokens": 39,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 57,
+      "end": 57,
+      "tokens": 13,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 59,
+      "end": 59,
+      "tokens": 15,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 61,
+      "end": 62,
+      "tokens": 16,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 64,
+      "end": 64,
+      "tokens": 28,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 68,
+      "end": 68,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 74,
+      "end": 98,
+      "tokens": 193,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 100,
+      "end": 108,
+      "tokens": 7,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 830,
+      "end": 830,
+      "tokens": 18,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 834,
+      "end": 855,
+      "tokens": 386,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1452,
+      "end": 1480,
+      "tokens": 440,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1525,
+      "end": 1546,
+      "tokens": 452,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1620,
+      "end": 1646,
+      "tokens": 514,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1700,
+      "end": 1730,
+      "tokens": 538,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1862,
+      "end": 1899,
+      "tokens": 479,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1954,
+      "end": 1970,
+      "tokens": 299,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2092,
+      "end": 2105,
+      "tokens": 307,
+      "reason": "adoption comparisons",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2112,
+      "end": 2119,
+      "tokens": 177,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2123,
+      "end": 2132,
+      "tokens": 192,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 3820,
+      "end": 3830,
+      "tokens": 171,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 3870,
+      "end": 3895,
+      "tokens": 454,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 4048,
+      "end": 4068,
+      "tokens": 396,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 4412,
+      "end": 4431,
+      "tokens": 378,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 4435,
+      "end": 4445,
+      "tokens": 111,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 5827,
+      "end": 5842,
+      "tokens": 251,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 6016,
+      "end": 6043,
+      "tokens": 521,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 6315,
+      "end": 6325,
+      "tokens": 188,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 7626,
+      "end": 7639,
+      "tokens": 68,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 8560,
+      "end": 8586,
+      "tokens": 435,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 10105,
+      "end": 10115,
+      "tokens": 145,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 10119,
+      "end": 10129,
+      "tokens": 204,
+      "reason": "model limits",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1481,
+      "end": 1483,
+      "tokens": 56,
+      "reason": "model checks",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 1485,
+      "end": 1488,
+      "tokens": 21,
+      "reason": "model checks",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2133,
+      "end": 2148,
+      "tokens": 286,
+      "reason": "model checks",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 4446,
+      "end": 4461,
+      "tokens": 230,
+      "reason": "model checks",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 7346,
+      "end": 7356,
+      "tokens": 193,
+      "reason": "model checks",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2559,
+      "end": 2566,
+      "tokens": 162,
+      "reason": "urn and population",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 2679,
+      "end": 2687,
+      "tokens": 117,
+      "reason": "urn and population",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 6750,
+      "end": 6761,
+      "tokens": 243,
+      "reason": "urn and population",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 6782,
+      "end": 6794,
+      "tokens": 194,
+      "reason": "urn and population",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "A",
+      "start": 4108,
+      "end": 4120,
+      "tokens": 244,
+      "reason": "urn and population",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1,
+      "end": 1,
+      "tokens": 15,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3,
+      "end": 6,
+      "tokens": 35,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 8,
+      "end": 8,
+      "tokens": 28,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 10,
+      "end": 10,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 76,
+      "end": 76,
+      "tokens": 2,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 78,
+      "end": 78,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 81,
+      "end": 81,
+      "tokens": 1,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 83,
+      "end": 83,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 86,
+      "end": 86,
+      "tokens": 6,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 88,
+      "end": 88,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 91,
+      "end": 91,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 93,
+      "end": 93,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 96,
+      "end": 96,
+      "tokens": 6,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 98,
+      "end": 98,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 101,
+      "end": 101,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 103,
+      "end": 103,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 106,
+      "end": 106,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 108,
+      "end": 108,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 111,
+      "end": 111,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 113,
+      "end": 113,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 116,
+      "end": 116,
+      "tokens": 8,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 118,
+      "end": 118,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 121,
+      "end": 121,
+      "tokens": 8,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 123,
+      "end": 123,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 126,
+      "end": 126,
+      "tokens": 6,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 128,
+      "end": 128,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 131,
+      "end": 131,
+      "tokens": 5,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 133,
+      "end": 133,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 136,
+      "end": 136,
+      "tokens": 3,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 138,
+      "end": 138,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 141,
+      "end": 141,
+      "tokens": 1,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 143,
+      "end": 143,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 146,
+      "end": 146,
+      "tokens": 3,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 148,
+      "end": 148,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 151,
+      "end": 151,
+      "tokens": 4,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 153,
+      "end": 153,
+      "tokens": 9,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 155,
+      "end": 155,
+      "tokens": 2,
+      "reason": "opening",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 51,
+      "end": 51,
+      "tokens": 5,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 53,
+      "end": 53,
+      "tokens": 8,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 55,
+      "end": 56,
+      "tokens": 39,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 58,
+      "end": 58,
+      "tokens": 9,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 60,
+      "end": 60,
+      "tokens": 5,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 62,
+      "end": 62,
+      "tokens": 4,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 64,
+      "end": 64,
+      "tokens": 9,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 66,
+      "end": 66,
+      "tokens": 3,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 68,
+      "end": 68,
+      "tokens": 9,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 71,
+      "end": 71,
+      "tokens": 7,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 73,
+      "end": 73,
+      "tokens": 9,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2958,
+      "end": 2958,
+      "tokens": 32,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2960,
+      "end": 2960,
+      "tokens": 11,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2962,
+      "end": 2969,
+      "tokens": 224,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2971,
+      "end": 2974,
+      "tokens": 116,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2976,
+      "end": 2978,
+      "tokens": 72,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2980,
+      "end": 2988,
+      "tokens": 267,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2990,
+      "end": 2996,
+      "tokens": 200,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2998,
+      "end": 3007,
+      "tokens": 287,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3009,
+      "end": 3015,
+      "tokens": 193,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3017,
+      "end": 3023,
+      "tokens": 241,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3025,
+      "end": 3032,
+      "tokens": 230,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3034,
+      "end": 3043,
+      "tokens": 302,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3045,
+      "end": 3053,
+      "tokens": 257,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3055,
+      "end": 3055,
+      "tokens": 14,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3057,
+      "end": 3063,
+      "tokens": 178,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3065,
+      "end": 3065,
+      "tokens": 7,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3067,
+      "end": 3067,
+      "tokens": 11,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3069,
+      "end": 3078,
+      "tokens": 221,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3080,
+      "end": 3083,
+      "tokens": 118,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3085,
+      "end": 3085,
+      "tokens": 8,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3087,
+      "end": 3094,
+      "tokens": 225,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3461,
+      "end": 3461,
+      "tokens": 5,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3463,
+      "end": 3464,
+      "tokens": 49,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3466,
+      "end": 3467,
+      "tokens": 51,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3469,
+      "end": 3473,
+      "tokens": 149,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3475,
+      "end": 3475,
+      "tokens": 8,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3479,
+      "end": 3485,
+      "tokens": 208,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3487,
+      "end": 3490,
+      "tokens": 129,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3492,
+      "end": 3496,
+      "tokens": 127,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3498,
+      "end": 3504,
+      "tokens": 199,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3506,
+      "end": 3507,
+      "tokens": 42,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4419,
+      "end": 4419,
+      "tokens": 3,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4421,
+      "end": 4423,
+      "tokens": 81,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4425,
+      "end": 4425,
+      "tokens": 20,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4427,
+      "end": 4432,
+      "tokens": 212,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4434,
+      "end": 4434,
+      "tokens": 30,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4436,
+      "end": 4443,
+      "tokens": 240,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4445,
+      "end": 4445,
+      "tokens": 9,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4447,
+      "end": 4449,
+      "tokens": 17,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4451,
+      "end": 4454,
+      "tokens": 125,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4456,
+      "end": 4458,
+      "tokens": 67,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4460,
+      "end": 4462,
+      "tokens": 103,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4464,
+      "end": 4465,
+      "tokens": 48,
+      "reason": "cost and renewal",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 266,
+      "end": 266,
+      "tokens": 10,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 268,
+      "end": 269,
+      "tokens": 60,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 271,
+      "end": 274,
+      "tokens": 139,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 276,
+      "end": 276,
+      "tokens": 33,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 319,
+      "end": 320,
+      "tokens": 71,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1485,
+      "end": 1485,
+      "tokens": 2,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1487,
+      "end": 1500,
+      "tokens": 439,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1502,
+      "end": 1502,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1504,
+      "end": 1506,
+      "tokens": 15,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1508,
+      "end": 1511,
+      "tokens": 75,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1513,
+      "end": 1513,
+      "tokens": 31,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2230,
+      "end": 2230,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2232,
+      "end": 2247,
+      "tokens": 484,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2249,
+      "end": 2249,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2251,
+      "end": 2253,
+      "tokens": 13,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2255,
+      "end": 2256,
+      "tokens": 58,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2258,
+      "end": 2262,
+      "tokens": 111,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2264,
+      "end": 2264,
+      "tokens": 30,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2733,
+      "end": 2733,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2735,
+      "end": 2745,
+      "tokens": 392,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2747,
+      "end": 2747,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2749,
+      "end": 2751,
+      "tokens": 14,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2753,
+      "end": 2755,
+      "tokens": 77,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 2757,
+      "end": 2758,
+      "tokens": 61,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3098,
+      "end": 3107,
+      "tokens": 193,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3109,
+      "end": 3111,
+      "tokens": 120,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 3113,
+      "end": 3116,
+      "tokens": 124,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4703,
+      "end": 4703,
+      "tokens": 8,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4705,
+      "end": 4707,
+      "tokens": 87,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4709,
+      "end": 4713,
+      "tokens": 132,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4715,
+      "end": 4718,
+      "tokens": 117,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5200,
+      "end": 5200,
+      "tokens": 10,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5202,
+      "end": 5206,
+      "tokens": 136,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5208,
+      "end": 5211,
+      "tokens": 110,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5213,
+      "end": 5213,
+      "tokens": 10,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5215,
+      "end": 5216,
+      "tokens": 7,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5739,
+      "end": 5739,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5741,
+      "end": 5744,
+      "tokens": 110,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5746,
+      "end": 5747,
+      "tokens": 64,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5749,
+      "end": 5764,
+      "tokens": 577,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5766,
+      "end": 5766,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 6563,
+      "end": 6563,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 6565,
+      "end": 6566,
+      "tokens": 35,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 6568,
+      "end": 6588,
+      "tokens": 678,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 6590,
+      "end": 6590,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 6592,
+      "end": 6594,
+      "tokens": 15,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7474,
+      "end": 7474,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7476,
+      "end": 7488,
+      "tokens": 430,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7490,
+      "end": 7490,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7492,
+      "end": 7494,
+      "tokens": 14,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7496,
+      "end": 7502,
+      "tokens": 200,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7504,
+      "end": 7504,
+      "tokens": 32,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7987,
+      "end": 7987,
+      "tokens": 3,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7989,
+      "end": 7991,
+      "tokens": 79,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7993,
+      "end": 8014,
+      "tokens": 749,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 8016,
+      "end": 8016,
+      "tokens": 9,
+      "reason": "pricing, compatibility, war and policy",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1735,
+      "end": 1735,
+      "tokens": 8,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1737,
+      "end": 1739,
+      "tokens": 67,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1741,
+      "end": 1741,
+      "tokens": 21,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1743,
+      "end": 1755,
+      "tokens": 133,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1793,
+      "end": 1793,
+      "tokens": 9,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1795,
+      "end": 1800,
+      "tokens": 166,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1802,
+      "end": 1802,
+      "tokens": 55,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1804,
+      "end": 1808,
+      "tokens": 154,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4781,
+      "end": 4783,
+      "tokens": 71,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4785,
+      "end": 4791,
+      "tokens": 171,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4793,
+      "end": 4793,
+      "tokens": 16,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4795,
+      "end": 4799,
+      "tokens": 45,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 4801,
+      "end": 4802,
+      "tokens": 37,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5217,
+      "end": 5219,
+      "tokens": 35,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 5221,
+      "end": 5221,
+      "tokens": 30,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7190,
+      "end": 7190,
+      "tokens": 7,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7192,
+      "end": 7195,
+      "tokens": 102,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 7197,
+      "end": 7203,
+      "tokens": 184,
+      "reason": "limits on versioning, tipping and late price cuts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1577,
+      "end": 1577,
+      "tokens": 3,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1579,
+      "end": 1582,
+      "tokens": 99,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1584,
+      "end": 1584,
+      "tokens": 30,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1757,
+      "end": 1760,
+      "tokens": 109,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1762,
+      "end": 1763,
+      "tokens": 56,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1765,
+      "end": 1765,
+      "tokens": 10,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1767,
+      "end": 1771,
+      "tokens": 159,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1773,
+      "end": 1773,
+      "tokens": 8,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1775,
+      "end": 1775,
+      "tokens": 28,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "S",
+      "start": 1777,
+      "end": 1778,
+      "tokens": 62,
+      "reason": "versioning detail",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1,
+      "end": 1,
+      "tokens": 11,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 3,
+      "end": 6,
+      "tokens": 25,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 8,
+      "end": 8,
+      "tokens": 19,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 10,
+      "end": 10,
+      "tokens": 9,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 63,
+      "end": 63,
+      "tokens": 11,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 65,
+      "end": 65,
+      "tokens": 8,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 67,
+      "end": 67,
+      "tokens": 14,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 69,
+      "end": 69,
+      "tokens": 8,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 71,
+      "end": 71,
+      "tokens": 10,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 73,
+      "end": 73,
+      "tokens": 13,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 75,
+      "end": 75,
+      "tokens": 14,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 77,
+      "end": 77,
+      "tokens": 8,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 79,
+      "end": 79,
+      "tokens": 15,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 81,
+      "end": 81,
+      "tokens": 6,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 83,
+      "end": 83,
+      "tokens": 11,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 85,
+      "end": 85,
+      "tokens": 16,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 87,
+      "end": 87,
+      "tokens": 6,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 89,
+      "end": 89,
+      "tokens": 15,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 91,
+      "end": 91,
+      "tokens": 12,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 93,
+      "end": 93,
+      "tokens": 14,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 95,
+      "end": 95,
+      "tokens": 10,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 97,
+      "end": 98,
+      "tokens": 18,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 100,
+      "end": 101,
+      "tokens": 20,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 103,
+      "end": 103,
+      "tokens": 7,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 105,
+      "end": 106,
+      "tokens": 11,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 108,
+      "end": 108,
+      "tokens": 12,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 110,
+      "end": 115,
+      "tokens": 55,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 117,
+      "end": 118,
+      "tokens": 29,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 120,
+      "end": 122,
+      "tokens": 30,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 124,
+      "end": 124,
+      "tokens": 65,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 126,
+      "end": 126,
+      "tokens": 9,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 128,
+      "end": 128,
+      "tokens": 13,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 130,
+      "end": 130,
+      "tokens": 11,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 132,
+      "end": 132,
+      "tokens": 9,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 134,
+      "end": 134,
+      "tokens": 2,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 136,
+      "end": 136,
+      "tokens": 4,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 138,
+      "end": 138,
+      "tokens": 2,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 140,
+      "end": 140,
+      "tokens": 6,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 142,
+      "end": 143,
+      "tokens": 23,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 145,
+      "end": 146,
+      "tokens": 28,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 148,
+      "end": 149,
+      "tokens": 28,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 151,
+      "end": 151,
+      "tokens": 18,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 153,
+      "end": 153,
+      "tokens": 2,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 155,
+      "end": 155,
+      "tokens": 6,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 157,
+      "end": 158,
+      "tokens": 24,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 160,
+      "end": 161,
+      "tokens": 28,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 163,
+      "end": 164,
+      "tokens": 29,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 166,
+      "end": 166,
+      "tokens": 21,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 168,
+      "end": 168,
+      "tokens": 3,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 170,
+      "end": 170,
+      "tokens": 5,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 172,
+      "end": 173,
+      "tokens": 26,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 175,
+      "end": 176,
+      "tokens": 22,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 178,
+      "end": 179,
+      "tokens": 19,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 269,
+      "end": 269,
+      "tokens": 61,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 271,
+      "end": 271,
+      "tokens": 122,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 273,
+      "end": 273,
+      "tokens": 75,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 275,
+      "end": 275,
+      "tokens": 88,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 277,
+      "end": 277,
+      "tokens": 39,
+      "reason": "edition and structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 403,
+      "end": 403,
+      "tokens": 175,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 405,
+      "end": 405,
+      "tokens": 142,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 407,
+      "end": 407,
+      "tokens": 102,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 409,
+      "end": 409,
+      "tokens": 141,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 413,
+      "end": 413,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 416,
+      "end": 416,
+      "tokens": 15,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 418,
+      "end": 418,
+      "tokens": 262,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 420,
+      "end": 420,
+      "tokens": 229,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 422,
+      "end": 422,
+      "tokens": 175,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 426,
+      "end": 426,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 429,
+      "end": 429,
+      "tokens": 16,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 431,
+      "end": 431,
+      "tokens": 95,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 451,
+      "end": 451,
+      "tokens": 7,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 453,
+      "end": 453,
+      "tokens": 122,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 568,
+      "end": 568,
+      "tokens": 151,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 570,
+      "end": 570,
+      "tokens": 172,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 572,
+      "end": 572,
+      "tokens": 100,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 574,
+      "end": 574,
+      "tokens": 159,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 576,
+      "end": 576,
+      "tokens": 172,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 580,
+      "end": 580,
+      "tokens": 15,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 582,
+      "end": 582,
+      "tokens": 80,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 584,
+      "end": 584,
+      "tokens": 34,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 586,
+      "end": 586,
+      "tokens": 50,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 588,
+      "end": 588,
+      "tokens": 50,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 592,
+      "end": 592,
+      "tokens": 26,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 594,
+      "end": 594,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 596,
+      "end": 596,
+      "tokens": 8,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 620,
+      "end": 620,
+      "tokens": 8,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 622,
+      "end": 622,
+      "tokens": 107,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 624,
+      "end": 624,
+      "tokens": 303,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 626,
+      "end": 626,
+      "tokens": 76,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 628,
+      "end": 628,
+      "tokens": 228,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 630,
+      "end": 630,
+      "tokens": 111,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 632,
+      "end": 632,
+      "tokens": 116,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 688,
+      "end": 688,
+      "tokens": 10,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 690,
+      "end": 690,
+      "tokens": 278,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 692,
+      "end": 692,
+      "tokens": 241,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 696,
+      "end": 696,
+      "tokens": 25,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 724,
+      "end": 724,
+      "tokens": 232,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 726,
+      "end": 726,
+      "tokens": 65,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 728,
+      "end": 728,
+      "tokens": 37,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 730,
+      "end": 730,
+      "tokens": 278,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 732,
+      "end": 732,
+      "tokens": 113,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 734,
+      "end": 734,
+      "tokens": 172,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 738,
+      "end": 738,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 793,
+      "end": 793,
+      "tokens": 213,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 795,
+      "end": 795,
+      "tokens": 88,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 797,
+      "end": 797,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 799,
+      "end": 799,
+      "tokens": 16,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 801,
+      "end": 801,
+      "tokens": 132,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 803,
+      "end": 803,
+      "tokens": 120,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 805,
+      "end": 805,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 807,
+      "end": 807,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 809,
+      "end": 809,
+      "tokens": 83,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 811,
+      "end": 811,
+      "tokens": 252,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 813,
+      "end": 813,
+      "tokens": 293,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 815,
+      "end": 815,
+      "tokens": 147,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 819,
+      "end": 819,
+      "tokens": 22,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 891,
+      "end": 891,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 893,
+      "end": 893,
+      "tokens": 12,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 895,
+      "end": 895,
+      "tokens": 129,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 897,
+      "end": 897,
+      "tokens": 180,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 899,
+      "end": 899,
+      "tokens": 197,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 901,
+      "end": 901,
+      "tokens": 50,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 903,
+      "end": 903,
+      "tokens": 15,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 905,
+      "end": 910,
+      "tokens": 186,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 912,
+      "end": 912,
+      "tokens": 30,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 914,
+      "end": 914,
+      "tokens": 29,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 916,
+      "end": 917,
+      "tokens": 241,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 921,
+      "end": 921,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 924,
+      "end": 925,
+      "tokens": 64,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 927,
+      "end": 927,
+      "tokens": 123,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 929,
+      "end": 929,
+      "tokens": 199,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 931,
+      "end": 931,
+      "tokens": 74,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 933,
+      "end": 933,
+      "tokens": 9,
+      "reason": "part I and diagram",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 433,
+      "end": 433,
+      "tokens": 188,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 435,
+      "end": 435,
+      "tokens": 133,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 437,
+      "end": 437,
+      "tokens": 210,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 439,
+      "end": 439,
+      "tokens": 116,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 441,
+      "end": 441,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 602,
+      "end": 602,
+      "tokens": 110,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 604,
+      "end": 604,
+      "tokens": 209,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 606,
+      "end": 606,
+      "tokens": 53,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 608,
+      "end": 608,
+      "tokens": 67,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 612,
+      "end": 612,
+      "tokens": 17,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 614,
+      "end": 614,
+      "tokens": 179,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 616,
+      "end": 616,
+      "tokens": 86,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 831,
+      "end": 831,
+      "tokens": 11,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 833,
+      "end": 833,
+      "tokens": 321,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 835,
+      "end": 835,
+      "tokens": 306,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 837,
+      "end": 837,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 861,
+      "end": 861,
+      "tokens": 317,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 863,
+      "end": 863,
+      "tokens": 175,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1185,
+      "end": 1185,
+      "tokens": 97,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1187,
+      "end": 1187,
+      "tokens": 49,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1189,
+      "end": 1189,
+      "tokens": 90,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1191,
+      "end": 1191,
+      "tokens": 78,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1313,
+      "end": 1313,
+      "tokens": 167,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1315,
+      "end": 1315,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1317,
+      "end": 1317,
+      "tokens": 10,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1319,
+      "end": 1319,
+      "tokens": 87,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1321,
+      "end": 1321,
+      "tokens": 154,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1431,
+      "end": 1431,
+      "tokens": 179,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1433,
+      "end": 1433,
+      "tokens": 144,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1435,
+      "end": 1435,
+      "tokens": 84,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1437,
+      "end": 1437,
+      "tokens": 142,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1441,
+      "end": 1441,
+      "tokens": 55,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1443,
+      "end": 1443,
+      "tokens": 111,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1445,
+      "end": 1445,
+      "tokens": 173,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1447,
+      "end": 1447,
+      "tokens": 100,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1449,
+      "end": 1449,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1491,
+      "end": 1491,
+      "tokens": 127,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1493,
+      "end": 1493,
+      "tokens": 162,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1495,
+      "end": 1495,
+      "tokens": 210,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1668,
+      "end": 1668,
+      "tokens": 178,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1670,
+      "end": 1670,
+      "tokens": 83,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1672,
+      "end": 1672,
+      "tokens": 6,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1674,
+      "end": 1675,
+      "tokens": 43,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1677,
+      "end": 1678,
+      "tokens": 43,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1680,
+      "end": 1681,
+      "tokens": 45,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1683,
+      "end": 1684,
+      "tokens": 43,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1686,
+      "end": 1686,
+      "tokens": 45,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1688,
+      "end": 1688,
+      "tokens": 184,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1692,
+      "end": 1692,
+      "tokens": 14,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1825,
+      "end": 1825,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1827,
+      "end": 1827,
+      "tokens": 285,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1829,
+      "end": 1829,
+      "tokens": 69,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1889,
+      "end": 1889,
+      "tokens": 153,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1891,
+      "end": 1891,
+      "tokens": 145,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1895,
+      "end": 1895,
+      "tokens": 29,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1938,
+      "end": 1938,
+      "tokens": 56,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1940,
+      "end": 1940,
+      "tokens": 134,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1942,
+      "end": 1942,
+      "tokens": 134,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1948,
+      "end": 1948,
+      "tokens": 92,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1950,
+      "end": 1950,
+      "tokens": 298,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1952,
+      "end": 1952,
+      "tokens": 242,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1954,
+      "end": 1954,
+      "tokens": 205,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2110,
+      "end": 2110,
+      "tokens": 99,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2112,
+      "end": 2112,
+      "tokens": 2,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2114,
+      "end": 2114,
+      "tokens": 122,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2116,
+      "end": 2116,
+      "tokens": 124,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2118,
+      "end": 2118,
+      "tokens": 2,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2120,
+      "end": 2120,
+      "tokens": 141,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2122,
+      "end": 2122,
+      "tokens": 2,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2124,
+      "end": 2124,
+      "tokens": 162,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2126,
+      "end": 2126,
+      "tokens": 82,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2128,
+      "end": 2128,
+      "tokens": 204,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2130,
+      "end": 2130,
+      "tokens": 9,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2132,
+      "end": 2132,
+      "tokens": 12,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 2134,
+      "end": 2134,
+      "tokens": 126,
+      "reason": "risk arithmetic, timing and scope",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1193,
+      "end": 1193,
+      "tokens": 66,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1195,
+      "end": 1195,
+      "tokens": 14,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1197,
+      "end": 1197,
+      "tokens": 57,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1199,
+      "end": 1199,
+      "tokens": 140,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1201,
+      "end": 1201,
+      "tokens": 181,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1205,
+      "end": 1205,
+      "tokens": 32,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1207,
+      "end": 1207,
+      "tokens": 100,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1209,
+      "end": 1209,
+      "tokens": 9,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1323,
+      "end": 1323,
+      "tokens": 219,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1325,
+      "end": 1325,
+      "tokens": 220,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1327,
+      "end": 1327,
+      "tokens": 152,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1329,
+      "end": 1329,
+      "tokens": 184,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1331,
+      "end": 1331,
+      "tokens": 27,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1333,
+      "end": 1333,
+      "tokens": 9,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1923,
+      "end": 1923,
+      "tokens": 229,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 1925,
+      "end": 1925,
+      "tokens": 134,
+      "reason": "leadership and pilot conditions",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "I",
+      "start": 604,
+      "end": 604,
+      "tokens": 209,
+      "reason": "verification",
+      "question": "Does the parallel-attempt figure follow from the independent model?",
+      "resolution": "No. The EPUB repeats the discrepancy. Omit the parallel estimate and record the calculation in the audit."
+    },
+    {
+      "source": "I",
+      "start": 626,
+      "end": 626,
+      "tokens": 76,
+      "reason": "verification",
+      "question": "Does the parallel-attempt figure follow from the independent model?",
+      "resolution": "No. The EPUB repeats the discrepancy. Omit the parallel estimate and record the calculation in the audit."
+    },
+    {
+      "source": "A",
+      "start": 1894,
+      "end": 1899,
+      "tokens": 48,
+      "reason": "verification",
+      "question": "Does the original Table 3 treat constant returns as flexible?",
+      "resolution": "No. The preference gap persists. PDF p. 23 confirms the table."
+    },
+    {
+      "source": "S",
+      "start": 3017,
+      "end": 3023,
+      "tokens": 241,
+      "reason": "verification",
+      "question": "Does the installed-base rule set a recurring renewal price?",
+      "resolution": "No. It concerns forward profit in present value, conditional on comparable ongoing costs and quality."
+    }
+  ],
+  "method": "Source-local Markdown line coordinates. Tokens estimated by bookrefs.tokens after removing blank lines, image placeholders and link targets. Search offsets, heading indexes, prior guides and separate original checks are outside the read totals."
+}

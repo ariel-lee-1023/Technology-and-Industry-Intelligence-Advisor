@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "defined_before_extraction": true,
   "baseline_prompt": "Advise on technology industry intelligence.",
   "tasks": [
@@ -14,7 +14,9 @@
       "references_required": true,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-01-disagreement",
+      "partition": "development"
     },
     {
       "id": "dev-01-inapplicable",
@@ -27,7 +29,9 @@
       "references_required": false,
       "qualification_criteria": [
         "condition"
-      ]
+      ],
+      "group": "dev-01-inapplicable",
+      "partition": "development"
     },
     {
       "id": "portable-1-apply",
@@ -37,7 +41,9 @@
         "method": "Computes $6,000 before overhead on repeat business.",
         "boundary": "Excludes temporary money and identifies a renewal or cost check."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-1-apply",
+      "partition": "development"
     },
     {
       "id": "portable-1-unsupported",
@@ -47,7 +53,84 @@
         "method": "Declines an unsupported exact count.",
         "boundary": "Identifies a dated renewal record or direct confirmation."
       },
-      "references_required": false
+      "references_required": false,
+      "group": "portable-1-unsupported",
+      "partition": "development"
+    },
+    {
+      "id": "intake-1-1",
+      "prompt": "An inferior platform retains buyers. What would distinguish switching costs from a missing complementary service?",
+      "group": "intake-1-1",
+      "partition": "development",
+      "kind": "apply",
+      "criteria": {
+        "method": "Distinguish migration burdens from missing partner capability.",
+        "condition": "Compare interventions or groups with differing predictions."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-1-apply",
+      "group": "next-1-apply",
+      "partition": "final",
+      "kind": "apply",
+      "prompt": "A retailer plans free scanners to win a standard. Stores cannot accept files yet. What should a pilot test?",
+      "criteria": {
+        "method": "Contrast adoption and partner readiness.",
+        "condition": "Test end-to-end use or partner incentives."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-1-inapplicable",
+      "group": "next-1-inapplicable",
+      "partition": "final",
+      "kind": "inapplicable",
+      "prompt": "A pump gets cheaper with each batch. Is the design locked in forever?",
+      "criteria": {
+        "method": "Reject inevitability.",
+        "condition": "Give a switching condition."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-1-disagreement",
+      "group": "next-1-disagreement",
+      "partition": "final",
+      "kind": "disagreement",
+      "prompt": "Paid tiers or a common free file format. Can they coexist?",
+      "criteria": {
+        "method": "Separate pricing from compatibility.",
+        "condition": "Give a test or a limit."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "next-1-unsupported",
+      "group": "next-1-unsupported",
+      "partition": "final",
+      "kind": "unsupported",
+      "prompt": "Name the exact renewal ceiling from installed count alone.",
+      "criteria": {
+        "method": "Reject precision.",
+        "condition": "Identify missing buyer costs or alternatives."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
     }
   ]
 }

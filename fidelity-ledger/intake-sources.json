@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "title": "Increasing Returns and Path Dependence in the Economy — W. Brian Arthur",
+      "language": "English",
+      "edition": "University of Michigan Press, ©1994 collection",
+      "reference": "references/reference-arthur-increasing-returns.md",
+      "original_format": "PDF",
+      "raw_sha256": "747e592527670d8dc0f78e1bed0206dba3d5f5ea3752c1ceb4717cfafea2e728",
+      "original_sha256": "e476d39fef1b34aef3b63dbb52de3b89eee56d4e51c6eee07706ad7c102fb7ef",
+      "reference_sha256": "8f4ca96251e3699b3aa2e85b1f8403b9303aa936b06f9d103492e43b730ff125",
+      "tokens": 2481,
+      "bytes": 769339,
+      "lines": 10262,
+      "written_language": "English",
+      "reading_id": "A",
+      "comparison_sha256": "1bdb7f8970c0d5176d133f116afdab15db98cccc5570785a7281917eebe39230"
+    },
+    {
+      "id": "S",
+      "title": "Information Rules: A Strategic Guide to the Network Economy — Carl Shapiro and Hal R. Varian",
+      "language": "English",
+      "edition": "Harvard Business School Press, first eBook October 1998, ©1999",
+      "reference": "references/reference-shapiro-varian-information-rules.md",
+      "original_format": "EPUB",
+      "raw_sha256": "9cb6d68a23bdedf9916b8e11a6ae6e61b042aa543ab87c54398d3285ae80ef61",
+      "original_sha256": "1fd00e7f59e1aa2c3e4e2004a6008770862744592d593a9e150820d5375bfaec",
+      "reference_sha256": "8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1",
+      "tokens": 2825,
+      "bytes": 752188,
+      "lines": 8528,
+      "written_language": "English",
+      "reading_id": "S"
+    },
+    {
+      "id": "I",
+      "title": "The Wide Lens: A New Strategy for Innovation — Ron Adner",
+      "language": "English",
+      "edition": "Portfolio/Penguin 2012, eISBN 9781101561324",
+      "reference": "references/reference-adner-wide-lens.md",
+      "original_format": "EPUB",
+      "raw_sha256": "83d80cb849ab5ab770774cfa3ebe1ab91dc323c410eafe57a674b1867dc2fbc4",
+      "original_sha256": "44a5dee350093c3bd7161ea907065aa0f717d5265bf75722b49ea46fcb491fd8",
+      "reference_sha256": "08c38e1abf7311ee866e606e725b4d29791038470be914c08ef35a9819590283",
+      "tokens": 2491,
+      "bytes": 458241,
+      "lines": 4188,
+      "written_language": "English",
+      "reading_id": "I"
+    }
+  ]
+}

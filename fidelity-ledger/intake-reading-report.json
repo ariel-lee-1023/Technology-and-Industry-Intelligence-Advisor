@@ -1,0 +1,26 @@
+{
+  "A": {
+    "unique_lines": 601,
+    "repeated_lines": 6,
+    "input_tokens": 10089,
+    "unresolved": [],
+    "coverage_fraction": 0.05856558175794192,
+    "budget_alert": false
+  },
+  "S": {
+    "unique_lines": 560,
+    "repeated_lines": 7,
+    "input_tokens": 13898,
+    "unresolved": [],
+    "coverage_fraction": 0.06566604127579738,
+    "budget_alert": false
+  },
+  "I": {
+    "unique_lines": 258,
+    "repeated_lines": 2,
+    "input_tokens": 19541,
+    "unresolved": [],
+    "coverage_fraction": 0.06160458452722063,
+    "budget_alert": false
+  }
+}

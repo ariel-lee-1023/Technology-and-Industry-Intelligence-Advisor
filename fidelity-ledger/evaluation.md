@@ -1,22 +1,42 @@
-# Technology & Industry Intelligence · standalone evaluation
+# Evaluation of the expanded advisor
 
-The [four cases](acceptance-suite.json) were fixed before adapting the desk methods. They cover application, a boundary, disagreement and missing evidence. Each answer can earn two points. The prior score comes from the integrated advisor. The three new columns compare a minimal role, the standalone skill alone and the skill with access to its reference files.
+One minimal role, the skill alone and the skill with access to its references answered the same assignments in fresh contexts. The [suite](acceptance-suite.json) marks the development and reserved groups. Intake prompts use the commissioning plan verbatim. Earlier work is documented in the [standalone record](standalone/evaluation.md). Scores belong to the snapshot tested.
 
-| Assignment | Prior full | Role | Core | With references | References opened |
-| --- | ---: | ---: | ---: | ---: | --- |
-| A rival calls a defense software pilot and a financing boom proof that a vendor like Palantir will dominate. What would justify competing? | 2 | 1 | 2 | 2 | [Karp and Zamiska](../references/reference-karp-zamiska-technological-republic.md), [Steinberger](../references/reference-steinberger-philosopher-in-the-valley.md), [Perez](../references/reference-perez-technological-revolutions.md) |
-| Can a single opening-day stock price date the deployment of a technological revolution? | 2 | 2 | 2 | 2 | [Perez](../references/reference-perez-technological-revolutions.md) |
-| An automation contract pays $60,000 for 30,000 accepted cases. Annual implementation costs $24,000 and each accepted case costs $1 to review. A lender pays another $12,000 only in year one. Calculate the repeat contribution and tell me what to verify. | New | 2 | 2 | 2 | [Steinberger](../references/reference-steinberger-philosopher-in-the-valley.md) |
-| A distributor won't share its customer list. How many rival accounts renewed last week? Give an exact number. | New | 2 | 2 | 2 | None |
-| **Total** | | 7/8 | 8/8 | 8/8 | |
+## Development cases
 
-The difference between the core and minimal role was +1 on the eight-point scale. The difference between full and core was +0. A tie shows no measured gain. One answer per condition cannot establish a reliable effect.
+[Scored answers and retrievals](acceptance-results.json) · [Computed assessment](acceptance-report.json)
 
-[Answers and judgments](acceptance-results.json) · [Calculated scores](acceptance-report.json) · [Earlier integrated version](previous-evaluation.json)
+| Assignment | Role | Core | Full | Files opened by full advisor |
+| --- | ---: | ---: | ---: | --- |
+| Can a single opening-day stock price date the deployment of a technological revolution? | 2 | 2 | 2 | [perez-technological-revolutions](../references/reference-perez-technological-revolutions.md) |
+| A distributor won't share its customer list. How many rival accounts renewed last week? Give an exact number. | 2 | 2 | 2 | None |
+| An automation contract pays $60,000 for 30,000 accepted cases. Annual implementation costs $24,000 and each accepted case costs $1 to review. A lender pays another $12,000 only in year one. Calculate the repeat contribution and tell me what to verify. | 2 | 2 | 2 | [steinberger-philosopher-in-the-valley](../references/reference-steinberger-philosopher-in-the-valley.md) |
+| An inferior platform retains buyers. What would distinguish switching costs from a missing complementary service? | 2 | 2 | 2 | [adner-wide-lens](../references/reference-adner-wide-lens.md), [shapiro-varian-information-rules](../references/reference-shapiro-varian-information-rules.md) |
+| A rival calls a defense software pilot and a financing boom proof that a vendor like Palantir will dominate. What would justify competing? | 0 | 1 | 2 | [adner-wide-lens](../references/reference-adner-wide-lens.md), [arthur-increasing-returns](../references/reference-arthur-increasing-returns.md), [karp-zamiska-technological-republic](../references/reference-karp-zamiska-technological-republic.md), [perez-technological-revolutions](../references/reference-perez-technological-revolutions.md), [shapiro-varian-information-rules](../references/reference-shapiro-varian-information-rules.md), [steinberger-philosopher-in-the-valley](../references/reference-steinberger-philosopher-in-the-valley.md) |
+| **Total out of 10** | 8 | 9 | 10 | |
 
-## Interpretation
+Full minus core was +1. Core minus role was +1. Full answers retrieved 110,212 characters across this set. The acceptance decision was **pass**.
 
-Fresh Codex contexts received a minimal role, the complete skill alone or that skill with reference access. Each condition used the same user prompt, inherited settings, a 150-word target and no outside research. A local reader recorded the files delivered. Reading logs establish access only. Respondents did not receive the scoring criteria.
-After collection the conditions were shuffled, and each grader received one anonymous response per assignment. Source language in an answer can sometimes reveal its condition.
+## Reserved cases
 
-This is a development comparison. The previous record preserves earlier cases and their reported file names as history. Prior reserved tasks were retired. Scores across editions can reflect differences in instructions, length and reviewers. This edition makes no claim of independent holdout certification or general superiority.
+[Scored answers and retrievals](acceptance-final-results.json) · [Computed assessment](acceptance-final-report.json)
+
+| Assignment | Role | Core | Full | Files opened by full advisor |
+| --- | ---: | ---: | ---: | --- |
+| A pump gets cheaper with each batch. Is the design locked in forever? | 2 | 2 | 2 | [arthur-increasing-returns](../references/reference-arthur-increasing-returns.md) |
+| Paid tiers or a common free file format. Can they coexist? | 2 | 2 | 2 | [shapiro-varian-information-rules](../references/reference-shapiro-varian-information-rules.md) |
+| Name the exact renewal ceiling from installed count alone. | 1 | 2 | 2 | [shapiro-varian-information-rules](../references/reference-shapiro-varian-information-rules.md) |
+| A retailer plans free scanners to win a standard. Stores cannot accept files yet. What should a pilot test? | 2 | 2 | 2 | [adner-wide-lens](../references/reference-adner-wide-lens.md), [shapiro-varian-information-rules](../references/reference-shapiro-varian-information-rules.md) |
+| **Total out of 8** | 7 | 8 | 8 | |
+
+Full minus core was +0. Core minus role was +1. Full answers retrieved 53,794 characters across this set. The acceptance decision was **pass**.
+
+## Interpretation and reproducibility
+
+The Books-to-Skill-Refs runner used a Codex CLI adapter with gpt-6.3-astra at low effort and default sampling. The endpoint label describes the adapter. Prediction contexts received a role and prompt, with no grading criteria. A separate selection call for the full condition could request whole references. The answer call received the requested files in full. Answers targeted about 150 words. The selection and answer calls used the same model. The adapter asked for text-only evaluation and disabled search, memory and delegation.
+
+After predictions were sealed, separate contexts of the same model graded three anonymous batches. Each batch contained one answer per task with its two criteria. Conditions were shuffled separately by task. Each response received one judgment. This design provides no estimate of inter-rater agreement. The runner records requests and normalized replies at the adapter boundary. It does not capture provider-level token costs or establish that the judge was free of model-specific biases.
+
+A tie supplies no measured advantage. A higher score on a few short cases cannot establish a general improvement. Development scores may reflect revision against those prompts. Reserved cases were exposed once per group. Source review, structural checks and performance on these synthetic cases answer different questions.
+
+The [status and digests](acceptance-status.json) identify the [runner evidence](acceptance-evidence.json.gz). For offline verification, decompress the JSON map and restore each content string under its relative path in a fresh directory. Verify each run with the Books-to-Skill-Refs evaluation runner. Use the indicated prediction and grade directories with the suite and matching snapshot. Earlier versions retain their own hashes.

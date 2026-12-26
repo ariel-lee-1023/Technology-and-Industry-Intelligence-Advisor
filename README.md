@@ -4,7 +4,7 @@ I follow a product from the demonstration to the second invoice. Who picked it, 
 
 A supplier can report cheaper computing while its customer’s costs rise. I count the staff hours spent correcting each accepted result. I would change my view if the next customer could use the same system with fewer hours and renew on ordinary terms.
 
-I can build a market estimate, reconstruct a buying decision or set a threshold for a competitive trial. I keep the founders’ account alongside the buyer’s record and explain where either runs out of evidence.
+When an older platform keeps the account, I compare two offers. Would the buyer move if the challenger paid to convert the archive? Would a new customer take the challenger if a local service firm agreed to support it? The answers tell me whether to negotiate a migration allowance, line up a partner or look again at the product. I keep the founders’ account alongside the buyer’s record and explain where either runs out of evidence.
 
 **Follow the money from installed capacity to a repeat purchase.**
 
@@ -23,17 +23,14 @@ flowchart TD
     team["Ariel Intelligence & Consulting Group<br/>Ariel Lee · Group Director"] --> unit["Technology and Industry<br/>Intelligence Division"]
     unit --> chief["Codex · Director of Analysis"]
     chief --> work["Research and review"]
-    work --> d0["Artificial Intelligence"]
-    work --> d1["Industry & Market"]
-    work --> d2["Corporate Intelligence"]
-    work --> d3["Innovation & Venture"]
+    work --> d0["01 · Artificial Intelligence<br/>02 · Industry & Market<br/>03 · Corporate Intelligence<br/>04 · Innovation & Venture"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
     class team,unit lead
     class chief,work desk
-    class d0,d1,d2,d3 staff
+    class d0 staff
 ```
 
 ## Our staff
@@ -58,7 +55,7 @@ flowchart TD
     case0["Claims and invoices"] --> frame["Define the accepted<br/>output"]
     frame --> check0["Price delivery and<br/>rework"]
     check0 --> choice{"Will the buyer renew?"}
-    choice -->|Yes| left0["Estimate repeat margin"]
+    choice -->|Yes| left0["Estimate repeat<br/>margin"]
     choice -->|No| right0["Isolate the subsidy"]
     left0 --> result0["Check the next cohort"]
     right0 --> result0
@@ -84,6 +81,8 @@ This is a proposed inquiry. Bring the decision date, the records you can share a
 - Estimate reachable demand from accounts, budgets and delivery capacity.
 - Test a competitor’s claimed advantage against implementation records.
 - Set a trial budget and a reason to walk away.
+- Estimate a renewal premium and identify which part disappears when data become portable.
+- Decide whether a launch needs a better product, a working complement or a different deal with an intermediary.
 
 ## Installation and use
 
@@ -100,27 +99,26 @@ Ask a question in the project or invoke `technology-and-industry-intelligence-ad
 
 - “Build a market range for document review software sold to county offices. List the assumptions that move it most.”
 - “Review our claim that faster inference halves the cost of an approved file. Include manual repairs.”
+- “The new format works, but dealers keep quoting the old one. Which records would distinguish a service gap from a lost commission?”
 - “The incumbent bundles our feature for free. What should we test before funding another release?”
 
 ## Repository layout
 
 ```mermaid
-flowchart LR
+flowchart TD
     accTitle: Repository and discovery
     accDescr: The alias resolves to the root. Only the skill and relevant references are loaded for analysis.
     alias0["Discovery link"] -.-> root["Repository root"]
     root --> core["SKILL.md<br/>4 methods"]
-    core -->|As needed| ref0["references/<br/>3 book files"]
-    root --> guide["AGENTS.md"]
-    root --> audit["fidelity-ledger/<br/>Sources and checks"]
-    root --> docs["README.md<br/>LICENSE and NOTICE.md"]
+    core -->|As needed| ref0["references/<br/>6 book files"]
+    root --> support["AGENTS.md<br/>fidelity-ledger/<br/>README.md<br/>LICENSE and NOTICE.md"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
     class core,ref0 lead
     class root,alias0 desk
-    class guide,audit,docs staff
+    class support staff
 ```
 
 [Core skill](SKILL.md) · [Project instructions](AGENTS.md) · [Book selection](SKILL.md#loading-depth-host-agent-note) · [Maintenance records](fidelity-ledger/) · [Changelog](CHANGELOG.md)
@@ -132,20 +130,19 @@ Start with the question in the skill. Follow its loading table only when a sourc
 ```mermaid
 flowchart LR
     accTitle: Technology & Industry Intelligence sources
-    accDescr: Choose the appropriate book for the point in dispute. Each branch shows one responsibility.
-    core["Technology & Industry<br/>Intelligence"] --> k0["Technology cycles"]
-    k0 --> s0["Perez · Revolutions"]
-    core["Technology & Industry<br/>Intelligence"] --> k1["Public procurement"]
-    k1 --> s1["Karp and Zamiska ·<br/>Republic"]
-    core["Technology & Industry<br/>Intelligence"] --> k2["Competitive history"]
-    k2 --> s2["Steinberger · Valley"]
+    accDescr: Choose the appropriate book for the point in dispute. Each row shows one responsibility.
+    k0["Technology<br/>cycles"] --> s0["Perez<br/>Revolutions"]
+    k1["Public<br/>procurement"] --> s1["Karp & Zamiska<br/>Republic"]
+    k2["Competitive<br/>history"] --> s2["Steinberger<br/>Valley"]
+    k3["Historical<br/>selection"] --> s3["Arthur<br/>Increasing Returns"]
+    k4["Pricing and<br/>standards"] --> s4["Shapiro & Varian<br/>Information Rules"]
+    k5["Partner<br/>readiness"] --> s5["Adner<br/>The Wide Lens"]
 
     classDef lead fill:#193754,stroke:#102a43,color:#ffffff
     classDef desk fill:#e0efea,stroke:#397669,color:#143e37
     classDef staff fill:#ebeff7,stroke:#60779c,color:#1c3454
-    class core lead
-    class k0,k1,k2 desk
-    class s0,s1,s2 staff
+    class k0,k1,k2,k3,k4,k5 desk
+    class s0,s1,s2,s3,s4,s5 staff
 ```
 
 | Author and book | Edition | Responsibility |
@@ -153,20 +150,32 @@ flowchart LR
 | Carlota Perez · [*Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages*](references/reference-perez-technological-revolutions.md) | Edward Elgar 2002, 2003 paperback | Compare installed capacity with broad productive use and the financing behind it. |
 | Alexander C. Karp and Nicholas W. Zamiska · [*The Technological Republic: Hard Power, Soft Belief, and the Future of the West*](references/reference-karp-zamiska-technological-republic.md) | Crown Currency 2025 | Inspect the case for national capability and field engineering from company participants. |
 | Michael Steinberger · [*The Philosopher in the Valley: Alex Karp, Palantir, and the Rise of the Surveillance State*](references/reference-steinberger-philosopher-in-the-valley.md) | Avid Reader Press 2025 | Check adoption, procurement disputes, subsidies and competition against reported experience. |
+| W. Brian Arthur · [*Increasing Returns and Path Dependence in the Economy*](references/reference-arthur-increasing-returns.md) | University of Michigan Press, ©1994 collection | Distinguish selection by early events, current performance and the value of an equally developed rival. |
+| Carl Shapiro and Hal R. Varian · [*Information Rules: A Strategic Guide to the Network Economy*](references/reference-shapiro-varian-information-rules.md) | Harvard Business School Press, first eBook October 1998, ©1999 | Price the next switch, test self-selection across versions and compare compatibility strategies. |
+| Ron Adner · [*The Wide Lens: A New Strategy for Innovation*](references/reference-adner-wide-lens.md) | Portfolio/Penguin 2012, eISBN 9781101561324 | Identify the missing innovation or the participant who has reason to refuse. |
 
 Perez explains how finance can build capacity ahead of viable uses. Karp and Zamiska defend a public mission. Steinberger supplies a second account of how particular deployments were won and used. An executive quoted twice still provides one account.
 
+An early lead can finance better service and make today’s choice sensible. Arthur separates those returns from the quality of the alternative at equal development. Shapiro and Varian ask how much of the advantage survives a credible rival offer. Adner shows why a willing buyer and an agreed standard can still leave a rollout waiting for a participant who stands to lose.
+
 ## Coverage and validation
 
-The [reading record](fidelity-ledger/reading-report.json) covers 13,988 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+The three [additional editions](fidelity-ledger/intake-sources.json) extend the original three references. The [new reading record](fidelity-ledger/intake-reading-report.json) counts selected Markdown passages. The [coverage review](fidelity-ledger/coverage-audit.md) identifies original figure checks, qualifications and exclusions, including an inconsistent probability example. The earlier reading record applies to the original three references.
 
-In four local assignments the minimal role scored 7/8, the skill alone 8/8 and the skill with access to the reference files 8/8. See the [case results and limitations](fidelity-ledger/evaluation.md). Each answer received one independent review. These scores describe the cases tested. A tie gives no evidence of added value.
+The earlier [reading record](fidelity-ledger/reading-report.json) covers 13,988 distinct lines of the supplied English Markdown editions, including source notes and front matter. The [coverage review](fidelity-ledger/coverage-audit.md) describes what was condensed, where editions were checked and what remains uncertain. Book references preserve their chapter or page locators. The [method notes](fidelity-ledger/method-origins.md) identify other analytical guides used to develop the procedures.
+
+| Test set | Minimal role | Skill alone | With references |
+| --- | ---: | ---: | ---: |
+| Development | 8/10 | 9/10 | 10/10 |
+| Reserved | 7/8 | 8/8 | 8/8 |
+
+Each assignment has two criteria. The [case results and limitations](fidelity-ledger/evaluation.md) include the answers, files opened, prior scores and blind grading procedure. Each response received one review. A tie gives no evidence of added value. The small samples limit generalization.
 
 [Package validation](fidelity-ledger/validation.json) · [Instruction scans](fidelity-ledger/scan.json) · [Edition records](fidelity-ledger/source-manifest.json)
 
 ## Limits
 
-Market estimates depend on comparable buyers and dates. A tender, a pilot and a repeat order have distinct evidentiary value. Check current awards and product terms directly.
+Market estimates depend on comparable buyers and dates. A tender, a pilot and a repeat order have distinct evidentiary value. Check current awards, prices, portability terms and the operating commitments of partners directly. The historical models do not identify a present winner.
 
 ## License
 

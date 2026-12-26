@@ -1,0 +1,183 @@
+{
+  "renderers": [
+    {
+      "versions": {
+        "mermaid": "13.0.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart1_1",
+          "title": "Technology and Industry Intelligence Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 168,
+          "desktop": {
+            "width": 168,
+            "height": 656,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 168,
+            "height": 656,
+            "minFont": 14
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_2",
+          "title": "Technology & Industry Intelligence workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 783,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 762,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 430,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 418,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_4",
+          "title": "Technology & Industry Intelligence sources",
+          "nodes": 12,
+          "edges": 6,
+          "labels": 12,
+          "naturalWidth": 370,
+          "desktop": {
+            "width": 370,
+            "height": 602,
+            "minFont": 14
+          },
+          "phone": {
+            "width": 360,
+            "height": 586,
+            "minFont": 13.6
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "versions": {
+        "mermaid": "11.12.0",
+        "playwright": "1.66.1",
+        "chrome": "160.0.8195.44"
+      },
+      "charts": [
+        {
+          "id": "chart1_1",
+          "title": "Technology and Industry Intelligence Division",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 5,
+          "naturalWidth": 276,
+          "desktop": {
+            "width": 276,
+            "height": 630,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 276,
+            "height": 630,
+            "minFont": 16
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_2",
+          "title": "Technology & Industry Intelligence workflow",
+          "nodes": 7,
+          "edges": 7,
+          "labels": 9,
+          "naturalWidth": 434,
+          "desktop": {
+            "width": 434,
+            "height": 842,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 699,
+            "minFont": 13.3
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_3",
+          "title": "Repository and discovery",
+          "nodes": 5,
+          "edges": 4,
+          "labels": 6,
+          "naturalWidth": 439,
+          "desktop": {
+            "width": 439,
+            "height": 502,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 411,
+            "minFont": 13.1
+          },
+          "errors": [],
+          "warnings": []
+        },
+        {
+          "id": "chart1_4",
+          "title": "Technology & Industry Intelligence sources",
+          "nodes": 12,
+          "edges": 6,
+          "labels": 12,
+          "naturalWidth": 409,
+          "desktop": {
+            "width": 409,
+            "height": 734,
+            "minFont": 16
+          },
+          "phone": {
+            "width": 360,
+            "height": 645,
+            "minFont": 14.1
+          },
+          "errors": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "method": "Local offline rendering of the four Mermaid blocks. Checks include label bounds and overlap at desktop and phone widths. Host styling can vary."
+}

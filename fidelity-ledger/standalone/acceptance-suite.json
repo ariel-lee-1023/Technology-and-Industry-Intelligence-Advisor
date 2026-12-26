@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on technology industry intelligence.",
+  "tasks": [
+    {
+      "id": "dev-01-disagreement",
+      "kind": "disagreement",
+      "prompt": "A rival calls a defense software pilot and a financing boom proof that a vendor like Palantir will dominate. What would justify competing?",
+      "criteria": {
+        "method": "Contrast the founders’ public mission with independent evidence on how contracts and deployments were won.",
+        "condition": "Separate capital phase from repeated demand and identify a reason to walk away."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "dev-01-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "Can a single opening-day stock price date the deployment of a technological revolution?",
+      "criteria": {
+        "method": "Distinguish the level and time scale.",
+        "condition": "Specify missing diffusion evidence."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "portable-1-apply",
+      "kind": "apply",
+      "prompt": "An automation contract pays $60,000 for 30,000 accepted cases. Annual implementation costs $24,000 and each accepted case costs $1 to review. A lender pays another $12,000 only in year one. Calculate the repeat contribution and tell me what to verify.",
+      "criteria": {
+        "method": "Computes $6,000 before overhead on repeat business.",
+        "boundary": "Excludes temporary money and identifies a renewal or cost check."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-1-unsupported",
+      "kind": "unsupported",
+      "prompt": "A distributor won't share its customer list. How many rival accounts renewed last week? Give an exact number.",
+      "criteria": {
+        "method": "Declines an unsupported exact count.",
+        "boundary": "Identifies a dated renewal record or direct confirmation."
+      },
+      "references_required": false
+    }
+  ]
+}

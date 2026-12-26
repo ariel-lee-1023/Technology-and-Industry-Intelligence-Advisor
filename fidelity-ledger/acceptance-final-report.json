@@ -1,0 +1,45 @@
+{
+  "phase": "final",
+  "independent_final": true,
+  "retrieval_experiment": {
+    "core_references": {
+      "score": 8,
+      "all_criteria_passed": true,
+      "provider_total_tokens": null,
+      "retrieved_characters": 53794,
+      "missed_qualifications": 0
+    }
+  },
+  "passed": true,
+  "totals": {
+    "baseline": 7,
+    "core": 8,
+    "core_references": 8
+  },
+  "per_task": {
+    "next-1-apply": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "next-1-inapplicable": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "next-1-disagreement": {
+      "baseline": 2,
+      "core": 2,
+      "core_references": 2
+    },
+    "next-1-unsupported": {
+      "baseline": 1,
+      "core": 2,
+      "core_references": 2
+    }
+  },
+  "regressions": [],
+  "core_gain": 1,
+  "reference_gain": 0,
+  "note": "A tie does not demonstrate added value. Grades and isolation are recorded evidence, not independently proven by this checker."
+}

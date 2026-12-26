@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~4,140 tokens, above its ~3,400 planning estimate (300 + 75x6 + 350x5 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/technology-and-industry-intelligence-advisor",
@@ -12,12 +14,32 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 2857,
-    "master_budget": 2825,
-    "master_capabilities": 4,
+    "master_body_tokens": 4140,
+    "master_budget": 3400,
+    "master_capabilities": 5,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
+      "reference-adner-wide-lens.md": {
+        "tokens": 2491,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 9,
+        "budget": 7800
+      },
+      "reference-arthur-increasing-returns.md": {
+        "tokens": 2481,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 10,
+        "budget": 8043
+      },
       "reference-karp-zamiska-technological-republic.md": {
         "tokens": 2692,
         "guideline": 14000,
@@ -38,6 +60,16 @@
         "sections": 15,
         "budget": 12196
       },
+      "reference-shapiro-varian-information-rules.md": {
+        "tokens": 2825,
+        "guideline": 19500,
+        "cap": 19500,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "technical",
+        "sections": 10,
+        "budget": 10650
+      },
       "reference-steinberger-philosopher-in-the-valley.md": {
         "tokens": 2365,
         "guideline": 14000,
@@ -49,6 +81,6 @@
         "budget": 8275
       }
     },
-    "books": 3
+    "books": 6
   }
 }

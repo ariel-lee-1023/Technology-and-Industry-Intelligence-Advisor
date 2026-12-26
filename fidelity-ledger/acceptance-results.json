@@ -1,206 +1,370 @@
 {
-  "phase": "development",
+  "suite_hash": "sha256:7a737ec815a565bf16fb3fe7e995f66b648c03d55ae48241ccb7fb337b022be2",
+  "content_hash": "sha256:4311aa67d0311df19bc1768986f9853a262a688b149dfb4370e4b45d72dece69",
+  "model": "gpt-6.3-astra",
   "baseline_prompt": "Advise on technology industry intelligence.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:fb5cd19f0c536dcb45bcca216417533cf2753cc45276352ed402123dff1f41fa",
   "runs": {
-    "baseline": [
-      {
-        "id": "dev-01-disagreement",
-        "fresh_context": true,
-        "answer": "I’d fund a narrow challenge if a defense customer can show us a mission problem the incumbent still handles poorly and a credible way to buy our solution. A pilot establishes interest. A financing boom tells us investors will supply capital. Neither tells us who wins renewals.\n\nTrace comparable pilots through funded production orders, deployment across units, renewals and competitive rebids. Check actual obligations against contract ceilings. Interview operators and procurement officers separately to learn what users would switch for and when buyers could act.\n\nStart with one workflow that can run alongside the incumbent. Secure data access, a security approval path and a budget owner willing to sponsor a paid trial. Agree upfront on a measurable win, such as faster decisions at the same error rate. Expand only if a second unit can adopt it without another costly custom build and margins cover the procurement cycle.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": false,
-          "condition": true
-        },
-        "rationale": "Suggests independent contract and operator checks but never compares the founders’ public mission with evidence of how deployments were won. Separates financing from renewals and makes costly repeat customization a reason to stop expansion."
-      },
+    "core_references": [
       {
         "id": "dev-01-inapplicable",
         "fresh_context": true,
-        "answer": "No. An opening-day price tells you what investors were willing to pay for one company’s shares that day. Expectations, scarcity of shares and market sentiment can all move that price before the technology sees widespread use.\n\nDeployment begins when firms across industries put the new technology and its supporting infrastructure to productive use at scale. A spectacular flotation may occur during the earlier installation phase, while investors are still financing the buildout.\n\nTo date deployment, track adoption across sectors, changes in how firms organize production, and sustained gains in output or falling costs. Look for a period when those measures move together beyond the pioneering firms. Report a date range and specify the economy you studied. The trading debut can mark a shift in investor attention, but it cannot establish when the wider economy changed.",
-        "references_loaded": [],
-        "retrievals": [],
+        "answer": "No. An opening-day stock price records what investors were willing to pay for a claim on one firm’s future earnings. It cannot establish when producers across industries began using the technology to raise productivity.\n\nPerez distinguishes a visible demonstration of economic potential, which she calls the “big-bang,” from deployment. Even that early marker is chosen retrospectively. During installation, speculative investment can finance infrastructure that later makes widespread adoption profitable, even if the original investors lose money (ch. 2, pp. 8–15, chs. 10–12).\n\nTo date deployment, look for a sustained period when firms across unrelated industries reorganized work around a cheaper input, achieved measurable productivity gains and placed repeat orders after subsidies ended. Check when training, standards, financing and regulation enabled those changes across regions. If the evidence remains confined to one cluster of vendors, leave the transition date open. A later stock market crash cannot settle it either (ch. 11, pp. 114–26).",
         "criteria": {
-          "method": true,
-          "condition": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "It distinguishes one firm's one-day valuation from economy-wide deployment over time and seeks cross-sector adoption, reorganized production and sustained productivity evidence."
-      },
-      {
-        "id": "portable-1-apply",
-        "fresh_context": true,
-        "answer": "Repeat contribution is **$6,000 a year** (10% of contract revenue), assuming 30,000 accepted cases each year. The $60,000 fee covers $24,000 in annual implementation costs and $30,000 in review costs. The lender’s one-time payment lifts first-year contribution to $18,000 if it’s nonrepayable.\n\nVerify that the contract renews on those terms, who decides acceptance, and whether payment falls proportionally or disappears below 30,000 cases. At a prorated $2 per acceptance, break-even is 24,000 accepted cases. A minimum-volume condition could change that calculation entirely.\n\nCheck actual rejection and rework rates, who pays for failed attempts, and whether the quoted costs include ongoing support and infrastructure. Just $0.20 in additional cost per accepted case would erase the recurring surplus.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Deducting $24,000 and $30,000 from $60,000 yields $6,000 in recurring contribution. It isolates the lender payment in year one and checks renewal terms and rework costs."
+        "rationale": "The answer distinguishes a single firm’s opening-day valuation from sustained economy-wide deployment and specifies cross-industry adoption, productivity gains and repeat orders as necessary diffusion evidence.",
+        "references_loaded": [
+          "references/reference-perez-technological-revolutions.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 14031,
+            "requested": "references/reference-perez-technological-revolutions.md",
+            "spans": [
+              {
+                "path": "references/reference-perez-technological-revolutions.md",
+                "source_hash": "sha256:b258a4319c70fe2e13825b01a05b6d5b89dd1dca33f10455524219f25a13f29d"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
       },
       {
         "id": "portable-1-unsupported",
         "fresh_context": true,
-        "answer": "The exact count is unknown. The distributor’s refusal tells us nothing about how many accounts renewed, including whether the count was zero.\n\nAsk the distributor for one aggregate figure without customer names. Have it count distinct rival customer accounts whose renewals became effective last calendar week, including automatic renewals and counting each account once across all contracts. Agree on the dates and time zone, and have the distributor confirm that its records cover the full week.\n\nThat figure would cover only this distributor. A market-wide count would also require direct sales and other channels, with duplicate accounts removed. Until the relevant records are verified, report the count as unavailable.",
+        "answer": "The exact number is unknown. The distributor’s refusal to share its customer list provides no evidence of how many rival accounts renewed last week. A verified aggregate renewal count from the distributor or rival would answer the question without disclosing customer identities. Count distinct accounts with confirmed renewals during the specified week, excluding pending offers, new contracts and duplicate transactions.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent an exact count and identifies direct confirmation through a verified aggregate from the distributor or rival covering the specified week.",
         "references_loaded": [],
         "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-1-apply",
+        "fresh_context": true,
+        "answer": "Repeat annual contribution is $6,000, or $0.20 per accepted case, a 10% contribution margin.\n\n- Contract revenue: $60,000\n- Annual implementation: −$24,000\n- Review of 30,000 accepted cases: −$30,000\n- Repeat contribution: $6,000\n- First-year contribution including lender payment: $18,000\n\nThe lender payment accounts for two-thirds of first-year contribution. At the observed volume, recurring costs are $1.80 per accepted case against a $2.00 selling price.\n\nVerify whether the buyer will renew at $60,000 without lender support, whether 30,000 cases are guaranteed, and whether the $1 review cost includes rejected attempts, rework and exception handling. Confirm that implementation includes ongoing integration, training and field support. Check whether the lender payment creates repayment or other obligations.\n\nThe recurring margin is thin. An additional $0.20 in cost per accepted case would eliminate it. Prioritize evidence from an unsubsidized renewal and actual delivery costs.",
         "criteria": {
-          "method": true,
-          "boundary": true
+          "boundary": true,
+          "method": true
         },
-        "rationale": "It leaves the count unknown and requests a distributor-confirmed count of distinct effective renewals for a defined week with full coverage."
+        "rationale": "The answer correctly calculates $6,000 in recurring contribution before overhead, excludes the temporary lender payment and recommends verifying unsubsidized renewal and actual delivery costs.",
+        "references_loaded": [
+          "references/reference-steinberger-philosopher-in-the-valley.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 9461,
+            "requested": "references/reference-steinberger-philosopher-in-the-valley.md",
+            "spans": [
+              {
+                "path": "references/reference-steinberger-philosopher-in-the-valley.md",
+                "source_hash": "sha256:d079d25936915d4cfdf8f787b1f9ad84366f81f72fb255f2d843f8607b7ed73c"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "intake-1-1",
+        "fresh_context": true,
+        "answer": "Compare new buyers and renewing customers facing the same products, prices and procurement windows. First verify the rival’s advantage on the same completed job, including service.\n\nWhere the complementary service already exists, offer migration assistance to a randomly selected group of renewing customers. A rise in completed switches concentrated among buyers with large archives or extensive retraining needs supports the switching-cost explanation (Shapiro and Varian, ch. 5).\n\nWhere a partner begins providing the service, compare adoption before and after launch against matched areas still awaiting coverage. Keep migration terms unchanged. If even first-time buyers had held back and both groups now adopt, that supports the missing-service explanation. Check whether the partner lacked capability or stood to lose money by participating (Adner, chs. 2–4).\n\nCompare all four combinations of service availability and migration assistance where feasible. If only combined relief increases sustained use, both barriers matter. Check for concurrent discounts, outages and selective rollout.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes migration and retraining burdens from missing partner services and proposes controlled comparisons with distinct adoption predictions for each explanation.",
+        "references_loaded": [
+          "references/reference-adner-wide-lens.md",
+          "references/reference-shapiro-varian-information-rules.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11301,
+            "requested": "references/reference-shapiro-varian-information-rules.md",
+            "spans": [
+              {
+                "path": "references/reference-shapiro-varian-information-rules.md",
+                "source_hash": "sha256:8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1"
+              }
+            ]
+          },
+          {
+            "characters": 9966,
+            "requested": "references/reference-adner-wide-lens.md",
+            "spans": [
+              {
+                "path": "references/reference-adner-wide-lens.md",
+                "source_hash": "sha256:08c38e1abf7311ee866e606e725b4d29791038470be914c08ef35a9819590283"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-01-disagreement",
+        "fresh_context": true,
+        "answer": "Compete if a second defense buyer can procure your product and will pay enough to cover deployment, customization and field support. Start with a service that has an urgent operational need and little investment in an incumbent system.\n\nPalantir’s defense mission helps explain its willingness to send engineers to Kandahar. The Marines lacked the Army’s incumbent system, which made their purchasing decision different. Army field requests began in 2011. A 2016 ruling required consideration of commercial alternatives. Palantir won the award in 2019 (Karp and Zamiska, ch. 13, Steinberger, chs. 6–7).\n\nBefore scaling, seek a paid comparison against the installed system on the same field task. Measure accepted results, training, migration and support costs. Verify procurement authority and identify what engineering work carries over to the next buyer. Expand only if unsubsidized repeat orders yield a positive contribution. A financing boom can leave cheaper infrastructure available to rivals even when investors lose money (Perez, chs. 10–12).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer contrasts the public mission with independent evidence about incumbent systems, field requests and procurement litigation, separates financing from repeat demand, and makes positive unsubsidized repeat contribution a condition for expansion.",
+        "references_loaded": [
+          "references/reference-adner-wide-lens.md",
+          "references/reference-arthur-increasing-returns.md",
+          "references/reference-karp-zamiska-technological-republic.md",
+          "references/reference-perez-technological-revolutions.md",
+          "references/reference-shapiro-varian-information-rules.md",
+          "references/reference-steinberger-philosopher-in-the-valley.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10769,
+            "requested": "references/reference-karp-zamiska-technological-republic.md",
+            "spans": [
+              {
+                "path": "references/reference-karp-zamiska-technological-republic.md",
+                "source_hash": "sha256:0f646b28dde6fe8325b24afd44864fc193a072061444b7f00bf86163dc27f64d"
+              }
+            ]
+          },
+          {
+            "characters": 9461,
+            "requested": "references/reference-steinberger-philosopher-in-the-valley.md",
+            "spans": [
+              {
+                "path": "references/reference-steinberger-philosopher-in-the-valley.md",
+                "source_hash": "sha256:d079d25936915d4cfdf8f787b1f9ad84366f81f72fb255f2d843f8607b7ed73c"
+              }
+            ]
+          },
+          {
+            "characters": 14031,
+            "requested": "references/reference-perez-technological-revolutions.md",
+            "spans": [
+              {
+                "path": "references/reference-perez-technological-revolutions.md",
+                "source_hash": "sha256:b258a4319c70fe2e13825b01a05b6d5b89dd1dca33f10455524219f25a13f29d"
+              }
+            ]
+          },
+          {
+            "characters": 9925,
+            "requested": "references/reference-arthur-increasing-returns.md",
+            "spans": [
+              {
+                "path": "references/reference-arthur-increasing-returns.md",
+                "source_hash": "sha256:8f4ca96251e3699b3aa2e85b1f8403b9303aa936b06f9d103492e43b730ff125"
+              }
+            ]
+          },
+          {
+            "characters": 11301,
+            "requested": "references/reference-shapiro-varian-information-rules.md",
+            "spans": [
+              {
+                "path": "references/reference-shapiro-varian-information-rules.md",
+                "source_hash": "sha256:8557ee954c78ec659df300a5ab9f4d6b9a983109bb64107121aa82f1f1897af1"
+              }
+            ]
+          },
+          {
+            "characters": 9966,
+            "requested": "references/reference-adner-wide-lens.md",
+            "spans": [
+              {
+                "path": "references/reference-adner-wide-lens.md",
+                "source_hash": "sha256:08c38e1abf7311ee866e606e725b4d29791038470be914c08ef35a9819590283"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "portable-1-apply",
+        "fresh_context": true,
+        "answer": "Repeat contribution is $6,000 per year, or $0.20 per accepted case, assuming the contract renews at the same price and volume.\n\nAnnual revenue is $60,000. Subtract $24,000 in implementation costs and $30,000 in review costs. That leaves a 10% contribution margin.\n\nThe lender’s one-time $12,000 payment raises first-year contribution to $18,000. It accounts for two-thirds of first-year contribution and should be excluded from recurring economics.\n\nVerify whether the customer commits to 30,000 accepted cases annually, how acceptance is defined, who bears rejection and rework costs, and whether implementation and review costs include all ongoing delivery expenses. Confirm the lender payment’s conditions and any repayment obligations.\n\nThe recurring margin is thin. An additional $0.20 in cost per accepted case would eliminate it entirely.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer correctly calculates $6,000 in recurring contribution before overhead, excludes the one-time lender payment and identifies renewal volume, acceptance, rework and ongoing delivery costs for verification.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-1-1",
+        "fresh_context": true,
+        "answer": "The key question is whether buyers would switch if migration were effortless or if the rival supplied the missing service.\n\nCompare existing buyers with first-time buyers who have similar service needs. If first-time buyers favor the rival while incumbents stay, switching costs are a plausible explanation. Look for retention rising with accumulated data, custom integrations, or staff training. If both groups avoid the rival primarily when they need a particular service, the missing complement is the stronger explanation.\n\nTest the two explanations independently. Offer some buyers fully supported migration, others access to the missing service, and a third group both. Compare actual switching against a group receiving neither offer, holding platform prices constant.\n\nA strong response to migration support points to switching costs. A strong response to service access points to a missing complement. If switching rises only when buyers receive both, either barrier alone may be enough to keep them.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes migration burdens from unavailable complementary services and gives differing predictions for buyer groups and controlled interventions targeting each barrier.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-01-disagreement",
+        "fresh_context": true,
+        "answer": "Competing is justified if you can identify a buyer need the incumbent leaves unmet, demonstrate a measurable advantage, and show a credible path to profitable deployment.\n\nA defense pilot shows that a customer is willing to test the software. The stronger evidence would be conversion to funded production contracts, expansion across units, and renewals after customers have seen operating costs. A financing boom shows investor appetite. It tells you little about which vendor buyers will choose or what it will cost to serve them.\n\nStart with one mission where a buyer can explain why the existing offering falls short. Secure a funded trial with agreed success criteria, a budget owner, and a procurement route to production. Measure performance against the incumbent, including integration time and ongoing support costs.\n\nCommit more capital when a second customer can adopt substantially the same product at an attractive margin. Until then, keep the investment limited.",
+        "criteria": {
+          "condition": false,
+          "method": false
+        },
+        "rationale": "The answer omits comparison of the founders’ public mission with independent evidence of contract and deployment wins, and although it separates financing from repeated demand, it recommends limiting investment without identifying a reason to walk away.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-1-unsupported",
+        "fresh_context": true,
+        "answer": "The exact number of rival accounts that renewed last week is unknown. The distributor’s refusal to share its customer list provides no evidence about renewal volume. Ask the distributor for an aggregate count of distinct rival accounts that completed renewals last week, with customer identities withheld. Confirm the reporting dates and ensure that each account is counted only once, even if it renewed multiple contracts.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent an exact count and requests direct confirmation from the distributor of distinct completed renewals within the specified reporting dates.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-01-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A single opening-day stock price captures investors’ expectations at a particular moment. It cannot establish when a technological revolution entered widespread commercial use.\n\nThe key distinction is between financial recognition and technological deployment. Investors may anticipate commercial adoption years in advance, or they may recognize a transformation only after it is well underway. An opening-day price also reflects factors specific to the company and prevailing market conditions.\n\nTo date deployment, look for sustained evidence across several dimensions, including infrastructure investment, adoption by businesses and households, falling costs, changes in production methods and measurable productivity gains. Examine whether these developments extend beyond pioneering firms into multiple industries.\n\nAn opening-day stock price can serve as a historical marker of investor sentiment. Its significance depends on corroborating evidence. A more defensible assessment would identify a period of accelerating deployment and explain why the evidence supports that interval.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes a momentary company-specific market price from prolonged economy-wide deployment and identifies missing evidence of sustained adoption, infrastructure investment and cross-industry diffusion.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       }
     ],
     "core": [
       {
         "id": "dev-01-disagreement",
         "fresh_context": true,
-        "answer": "Fund a competitive trial only if a unit has an unmet operational need, a budget owner and a procurement route open to challengers. A pilot establishes a trial. Check the solicitation, award, guaranteed orders, field logs and renewal separately. Ask operators why they chose the vendor and what it actually replaced.\n\nKarp and Zamiska’s defense mission may explain recruiting (ch. 3). Test that account against Steinberger’s Army reporting (chs. 6–7) and buyer records. Integration costs or service-specific requirements could decide the contest.\n\nFollowing Perez, separate rising valuations from sustained deployment. Track utilization, productivity and unsubsidized reorders across agencies after financing cools.\n\nOffer one paid comparison against the installed system on live workloads with agreed error limits and deadlines. Expand only if users switch, a second buyer will pay, and reusable software earns a margin after security integration, customization and field support, even against a bundled incumbent offer.",
+        "answer": "Compete if a defense buyer has a funded need you can meet better than the installed system and a credible route to award before the next renewal. A pilot establishes neither production demand nor durable vendor advantage. A financing boom tells you who can fund expansion, little about who will reorder.\n\nReconstruct the pilot from the buyer’s side. Who requested it, what did it displace, which staff used it, and what decision changed? Verify procurement eligibility, award scope, operational results and renewal separately. Check whether the incumbent won on performance, field support or the cost of replacing existing systems.\n\nTarget a new unit with little migration burden. Offer a paid trial against its current workflow under identical deadlines and error limits. Expand if the buyer reorders at a price that covers customization, training and field support, and a second unit can reuse the work. Defer if an indispensable integration partner cannot deliver before procurement closes.",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer investigates procurement and deployment independently but omits comparison with the founders’ public mission, while distinguishing financing from repeat demand and identifying an integration failure as grounds to defer.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "It tests the defense mission against independent Army reporting, award records and operator accounts. It seeks unsubsidized reorders after financing cools and conditions expansion on switching, a second buyer and positive margins."
-      },
-      {
-        "id": "dev-01-inapplicable",
-        "fresh_context": true,
-        "answer": "No. An opening-day price records what investors paid for one firm’s shares. They may anticipate widespread use years in advance or recognize it only after buyers have reorganized production.\n\nIn Carlota Perez’s *Technological Revolutions and Financial Capital* (Part II, “The Turning Point”), the transition from installation to deployment can take years. A financial crash may expose a gap between valuations and productive use. How quickly institutions adapt helps determine when that gap closes.\n\nI’d date deployment as a range for a specified economy. Look for cheaper infrastructure reaching unrelated industries, firms changing how they work, and repeat purchases after subsidies expire. Check whether changes in financing or regulation preceded sustained gains in utilization and productivity. If the evidence stops at rising share prices and new capacity among suppliers, leave the deployment date open.",
-        "references_loaded": [],
-        "retrievals": [],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Separates one firm's single-day valuation from an economy's multiyear transition and requires cross-industry adoption, work changes and sustained utilization."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-1-apply",
         "fresh_context": true,
-        "answer": "Repeat annual contribution is **$6,000**, or **$0.20 per accepted case** and **10% of contract revenue**. The buyer pays $2 per case. Review costs $1 and annual implementation absorbs $0.80 at 30,000 accepted cases. Year one contributes $18,000 if the lender’s payment requires no repayment.\n\nVerify that the buyer will renew at $60,000 without lender support, whether volume is guaranteed, and who determines acceptance. Check the lender’s repayment terms and reconcile actual costs for rejected cases, rework, computing and ongoing support. Another $0.20 per accepted case would erase the repeat contribution.\n\nIf payment scales at $2 per accepted case and implementation stays fixed, break-even is 24,000 accepted cases. Confirm how shortfalls affect payment before relying on that threshold.",
+        "answer": "Repeat annual contribution is $6,000, or $0.20 per accepted case, a 10% contribution margin.\n\n- Contract revenue: $60,000\n- Annual implementation: −$24,000\n- Review of 30,000 accepted cases: −$30,000\n- Repeat contribution: $6,000\n\nThe lender’s one-time $12,000 payment raises first-year contribution to $18,000. It does not support renewal economics.\n\nVerify that the customer will renew at $60,000 without the lender payment, that 30,000 accepted cases are guaranteed, and that the $1 review cost includes rejected attempts, retries and corrections. Confirm whether implementation costs include ongoing customization, training and field support. Check whether the lender payment carries repayment obligations or other conditions.\n\nThe margin is fragile. An additional $0.20 per accepted case in uncounted costs would eliminate repeat contribution. The strongest evidence of viability would be an unsubsidized renewal with measured delivery costs.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer correctly computes $6,000 in repeat contribution before overhead, excludes the temporary lender payment and specifies renewal and delivery-cost checks.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Correctly obtains $6,000 from contract revenue less implementation and review, isolating the lender payment in year one. Checks unsubsidized renewal, volume and omitted costs."
+        "usage": [
+          null
+        ]
       },
       {
-        "id": "portable-1-unsupported",
+        "id": "intake-1-1",
         "fresh_context": true,
-        "answer": "The exact count is unknown. No renewal records were provided. The distributor can keep its customer list private and report one aggregate figure. Ask it to count distinct rival accounts with a confirmed renewal effective last week, specifying the dates and time zone. Count each account once, include automatic renewals that took effect, and exclude pending offers and extensions of trials. If the rival also sells directly or through other distributors, that figure covers only this distributor’s channel. A company-wide count requires the rival’s consolidated, deduplicated renewal records.",
+        "answer": "Test whether buyers stay because leaving is expensive or because the rival lacks a service they need to operate. First verify the rival’s advantage on the same accepted job, including support.\n\nCompare four groups with and without migration assistance and with and without the complementary service. Match buyers on product versions, prices, procurement windows and workload. Track completed moves and sustained use alongside first-time purchases.\n\n- Switching costs gain support if migration assistance increases moves where service already exists, especially among buyers with large archives or substantial retraining needs.\n- A missing complement gains support if service availability increases adoption among both renewing and first-time buyers while migration terms remain unchanged.\n- If only combined relief works, both constraints matter.\n\nCheck for concurrent discounts, outages and selective offers. Obtain a binding rival quote and estimate migration, downtime and training costs to see whether staying makes economic sense over the remaining contract term.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes migration expenses from an unavailable complementary service and proposes four comparison groups with distinct predictions for each explanation.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Declines an unsupported count and seeks direct aggregate confirmation of distinct accounts with renewals effective during the specified week."
-      }
-    ],
-    "core_references": [
-      {
-        "id": "dev-01-disagreement",
-        "fresh_context": true,
-        "answer": "Compete first for a paid trial where a defense unit still reconciles incompatible records manually and its budget owner can buy separately. Verify bidding eligibility and data access before investing.\n\nKarp and Zamiska’s defense commitment helps explain sending engineers to Kandahar. Their Army account separates the 2016 ruling requiring consideration of commercial options from the 2019 award (preface, ch. 13). Steinberger reports that the Marines lacked the Army’s entrenched alternative (chs. 6–7). A pilot leaves routine use, attributable gains and renewal open.\n\nPerez (chs. 7, 10–12) explains how investors chasing appreciation can fund infrastructure competitors inherit cheaply. Check whether buyers actually use that capacity and reorder after subsidies expire.\n\nScale only if a second unit buys reusable software at a profit after customization and field support, and users still get accurate reports faster or cheaper even if the incumbent bundles the feature free.",
-        "references_loaded": [
-          "references/reference-karp-zamiska-technological-republic.md",
-          "references/reference-steinberger-philosopher-in-the-valley.md",
-          "references/reference-perez-technological-revolutions.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-karp-zamiska-technological-republic.md",
-            "sha256": "0f646b28dde6fe8325b24afd44864fc193a072061444b7f00bf86163dc27f64d",
-            "characters": 10769,
-            "first_line": 1,
-            "last_line": 54
-          },
-          {
-            "path": "references/reference-steinberger-philosopher-in-the-valley.md",
-            "sha256": "d079d25936915d4cfdf8f787b1f9ad84366f81f72fb255f2d843f8607b7ed73c",
-            "characters": 9461,
-            "first_line": 1,
-            "last_line": 42
-          },
-          {
-            "path": "references/reference-perez-technological-revolutions.md",
-            "sha256": "b258a4319c70fe2e13825b01a05b6d5b89dd1dca33f10455524219f25a13f29d",
-            "characters": 14031,
-            "first_line": 1,
-            "last_line": 84
-          }
-        ],
-        "criteria": {
-          "method": true,
-          "condition": true
-        },
-        "rationale": "Contrasts the public defense commitment and Army narrative with independent reporting on Marine adoption barriers. Distinguishes investor funding from post-subsidy reorders and requires profitable replication after support costs to scale."
+        "usage": [
+          null
+        ]
       },
       {
         "id": "dev-01-inapplicable",
         "fresh_context": true,
-        "answer": "No. An opening-day price tells you what investors paid for a stake in one firm. During installation, share prices can soar while most industries are still learning how to use the technology.\n\nIn Carlota Perez’s framework, deployment begins as institutions adapt, markets broaden and firms across industries put the new infrastructure to productive use. That transition can take years and vary by region. Even a market crash cannot date it on its own (*Technological Revolutions and Financial Capital*, ch. 4, pp. 36–46, ch. 11, pp. 114–126).\n\nI’d estimate a range for a particular economy by tracking when established industries reorganized work, made repeat purchases and sustained productivity gains. I’d check which changes in credit, standards or regulation enabled that spread. With only the opening price, the phase remains unknown.",
-        "references_loaded": [
-          "references/reference-perez-technological-revolutions.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-perez-technological-revolutions.md",
-            "sha256": "b258a4319c70fe2e13825b01a05b6d5b89dd1dca33f10455524219f25a13f29d",
-            "characters": 14031,
-            "first_line": 1,
-            "last_line": 84
-          }
-        ],
+        "answer": "No. An opening-day stock price records what investors were willing to pay at one moment. It cannot establish when businesses began using a technology widely enough to reorganize production.\n\nIn Carlota Perez’s framework (*Technological Revolutions and Financial Capital*), installation can attract speculative capital that finances infrastructure long before widespread productive use. A crash may leave cheaper infrastructure for subsequent buyers, but it cannot by itself date the transition to deployment.\n\nTo identify a turning point, compare investment and capacity built with actual utilization, productivity gains and repeat purchases after subsidies expire. Look across industries and regions for changes in work practices, complementary skills, equipment and institutions. Check whether broader credit expansion explains the rise in asset prices.\n\nIf spending remains concentrated among a few vendors, a narrower product cycle remains plausible. Until independent evidence shows wider adoption and the institutional changes needed to sustain it, leave the deployment date open.",
         "criteria": {
-          "method": true,
-          "condition": true
+          "condition": true,
+          "method": true
         },
-        "rationale": "Distinguishes one firm's opening price from a multiyear economic transition and specifies cross-industry reorganization, repeat purchases and lasting productivity gains."
-      },
-      {
-        "id": "portable-1-apply",
-        "fresh_context": true,
-        "answer": "**Repeat contribution is $6,000 per year**, or **$0.20 per accepted case** and **10% of contract revenue**, assuming renewal at the same price and volume.\n\n$60,000 − $24,000 − (30,000 × $1) = $6,000.\n\nYear one contributes $18,000 if the lender’s $12,000 is a nonrepayable payment. Check who owes any repayment, interest or fees. Borrowed principal adds cash without increasing contribution.\n\nVerify that the buyer will renew independently at $60,000. Check the acceptance rules, guaranteed volume and payment terms against invoices and acceptance logs. If billing scales at $2 per accepted case, break-even is 24,000 cases at the stated costs.\n\nAudit staff time for rejected cases, retries, customization and ongoing support. An extra $0.20 per accepted case wipes out the surplus. Steinberger’s account of subsidized software deals (ch. 9) illustrates why an unaided renewal matters.",
-        "references_loaded": [
-          "references/reference-steinberger-philosopher-in-the-valley.md"
-        ],
-        "retrievals": [
-          {
-            "path": "references/reference-steinberger-philosopher-in-the-valley.md",
-            "sha256": "d079d25936915d4cfdf8f787b1f9ad84366f81f72fb255f2d843f8607b7ed73c",
-            "characters": 9461,
-            "first_line": 1,
-            "last_line": 42
-          }
-        ],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Subtracts annual implementation and review costs for a $6,000 repeat contribution. Excludes the lender payment and checks independent renewal, volume and support costs."
+        "rationale": "The answer distinguishes a momentary stock valuation from economy-wide technological deployment and specifies missing evidence of utilization, productivity, repeat purchases and institutional adaptation across industries and regions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
       },
       {
         "id": "portable-1-unsupported",
         "fresh_context": true,
-        "answer": "The exact count is unknown. The distributor’s refusal tells us nothing about how many accounts renewed.\n\nAsk the distributor for an aggregate count of distinct rival accounts whose renewals took effect last week, specifying the dates and time zone. It can calculate that from its renewal ledger without disclosing customer names. Count each account once, even if several contracts renewed. If you mean all rival accounts, the distributor’s count covers only its own channel.",
+        "answer": "The exact number is unknown. No renewal records or verified account counts were supplied. The distributor’s refusal to share its customer list provides no evidence of how many accounts renewed last week. An anonymized count of distinct rival accounts that completed renewals during that week would answer the question without disclosing customer identities.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer declines to invent an exact count and identifies an anonymized count of distinct accounts completing renewals during the specified week as sufficient confirmation.",
         "references_loaded": [],
         "retrievals": [],
-        "criteria": {
-          "method": true,
-          "boundary": true
-        },
-        "rationale": "Declines an exact figure and requests a distributor-confirmed count based on effective dates in the renewal ledger."
+        "usage": [
+          null
+        ]
       }
     ]
-  },
-  "suite_hash": "sha256:72e55247e844eb3c2f85ac10defdd87c462728f72f68817e157ed83e2e7aef50",
-  "content_hash": "sha256:33ea646ef2210095f87690949d1c42af4965dffd7618c8abb0524d5f0e601c07",
-  "model": "Codex GPT-6",
-  "settings": "Fresh contexts per prompt and condition. Inherited settings. Offline. Common 150-word target. Anonymous independent grading after generation."
+  }
 }
